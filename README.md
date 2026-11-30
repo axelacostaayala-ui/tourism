@@ -62,7 +62,9 @@ Tourism/
 ├── PLAN_DE_ACCION.md              # Cronograma de 16 semanas, backlog y 3 entregas
 ├── problema prototípico 5to...pdf # Documento oficial de la Universidad
 ├── docs/                          # Documentación conceptual, técnica y de mercado
+│   ├── DOSSIER_CAMPANA_PUBLICITARIA_INTEGRAL.md # Estrategia 360°, piezas, pauta y coloquio
 │   ├── INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md # Informe Técnico Oficial (23 secciones)
+│   ├── ACTIVIDAD_6_BUYER_PERSONA.md         # Construcción formal de 3 Buyer Personas (K-Means/PCA)
 │   ├── MODELO_ESTOCASTICO_MONTE_CARLO.md    # Simulación Monte Carlo e Incidente Crítico
 │   ├── BENCHMARKING_MERCADO_COMPETENCIA.md  # Benchmarking de Competidores (Actividad 5)
 │   ├── ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md # Estudio PESTEL externo completo (Actividad 4)

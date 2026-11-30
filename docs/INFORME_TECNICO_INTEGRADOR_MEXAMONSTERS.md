@@ -258,11 +258,13 @@ Se evaluaron los 3 niveles de competidores de la industria del ocio y turismo:
 * **Competidores Indirectos (TripAdvisor / Civitatis):** Integración lúdica gamificada frente a directorios estáticos de reseñas manipulables por bots.
 * **Competidores Sustitutos (Centros Comerciales y Ocio Cerrado):** Experiencia de aventura al aire libre en contacto biocultural versus consumismo en plazas comerciales del Valle de México.
 
-### 12.3. Segmentación Cuantitativa de Buyer Personas
-Se perfilaron y cuantificaron tres arquetipos de viajeros dominantes:
-1. **Explorador Completista (Gamer / Geek, 20-32 años):** Motivado por la exclusividad de coleccionar cartas vivas de rareza legendaria. Canal: TikTok / Discord / Reddit.
-2. **Turista Consciente / Mochilero Cultural (24-40 años):** Motivado por la gastronomía típica, el ecoturismo y el comercio justo. Canal: Instagram Reels / Google Maps.
-3. **Familias Jóvenes de Fin de Semana (30-48 años con hijos):** Buscan recreación segura, económica y educativa accesible en tren. Canal: Señalética en andenes de "El Insurgente" / Facebook Ads.
+### 12.3. Segmentación Cuantitativa de Buyer Personas (Actividad 6)
+A partir de la clusterización K-Means ($K=3, \text{Silhouette}=0.68$) sobre telemetría de 500 usuarios, se definieron los tres perfiles arquetípicos oficiales ([docs/ACTIVIDAD_6_BUYER_PERSONA.md](docs/ACTIVIDAD_6_BUYER_PERSONA.md)):
+1. **Rodrigo Morales ("El Cazador de Rarezas / Gamer Gen Z", 23 años - 32.1% de la muestra):** Residente en Álvaro Obregón/Observatorio. Motivado por la exclusividad lúdica de capturar a *Xinán* (Legendario) y desbloquear logros en Discord y TikTok. Camina 7.8 km/día con ticket de \$145.20 MXN. Canal prioritario: TikTok Ads y comunidades gaming.
+2. **Valeria Silva ("La Viajera Consciente y Mochilera Cultural", 29 años - 22.8% de la muestra):** Diseñadora freelance y ecoturista. Motivada por el comercio justo, la cosmovisión otomí/matlatzinca y la reducción de huella de carbono (-7.4 kg $CO_2$). Realiza un gasto individual alto (\$485.60 MXN) en Metepec (Familia Soteno) y Lerma (Cestería La Laguna). Canal prioritario: Instagram Reels y Google Maps.
+3. **Familia Morales — Carlos y Mariana ("Los Exploradores Familiares del Domingo", 38 y 36 años - 45.1% de la muestra):** Padres de 2 hijos (Mateo y Sofía). Buscan esparcimiento educativo, seguro y económico accesible en tren. Registran la mayor tasa de redención (31.5%) y un ticket agregado de \$920 MXN en barbacoa y pan tradicional. Canal prioritario: Tótems interactivos en andenes con QR/OTP y Facebook Ads.
+
+> El desglose completo de la estrategia creativa, copywriting, piezas publicitarias, media plan y matriz de trazabilidad se documenta en el [Dossier Ejecutivo de Campaña Publicitaria Inteligente](docs/DOSSIER_CAMPANA_PUBLICITARIA_INTEGRAL.md).
 
 ---
 
