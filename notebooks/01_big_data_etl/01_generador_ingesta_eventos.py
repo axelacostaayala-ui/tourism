@@ -25,7 +25,7 @@ PROCESSED_DIR = os.path.join(BASE_DIR, "datos", "processed")
 
 def cargar_catalogos():
     """Carga los catálogos base del corredor piloto."""
-    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_guardianes.csv"
+    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_mexamonsters.csv"
     mexamonsters_df = pd.read_csv(os.path.join(PROCESSED_DIR, cat_file))
     pois_df = pd.read_csv(os.path.join(PROCESSED_DIR, "puntos_interes_pois.csv"))
     comercios_df = pd.read_csv(os.path.join(PROCESSED_DIR, "directorio_comercios_afiliados.csv"))

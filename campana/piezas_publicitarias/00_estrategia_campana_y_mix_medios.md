@@ -1,5 +1,5 @@
 # Estrategia de Campaña Publicitaria y Mix de Medios
-## Proyecto: Guardianes del Territorio (Turismo Sostenible y Gamificación)
+## Proyecto: Mexamonsters (Turismo Sostenible y Gamificación)
 **Licenciatura en Ciencias de Datos para Negocios — 5to Semestre (Universidad Rosario Castellanos)**  
 **UCA:** Mercadotecnia Digital e Investigación de Operaciones  
 **Responsable:** Integrante 3 (Product & Growth / Marketing Lead)
@@ -8,11 +8,11 @@
 
 ##  1. Concepto Creativo Central
 
-> **"Despierta a los Guardianes: Tu Tren a las Leyendas Vivas"**
+> **"Despierta a los Mexamonsters: Tu Tren a las Leyendas Vivas"**
 
 La campaña busca transformar la percepción del viaje en el Tren Interurbano "El Insurgente", pasando de un simple medio de transporte suburbano a una **puerta de entrada a una aventura cultural gamificada en el mundo real**. 
 
-A diferencia de las campañas turísticas convencionales que promocionan fotos genéricas de monumentos, nuestra narrativa posiciona al viajero como un **explorador activo** que rescata la memoria y apoya directamente a los guardianes humanos del territorio: artesanos, cocineras tradicionales y cuidadores ambientales.
+A diferencia de las campañas turísticas convencionales que promocionan fotos genéricas de monumentos, nuestra narrativa posiciona al viajero como un **explorador activo** que rescata la memoria y apoya directamente a los mexamonsters humanos del territorio: artesanos, cocineras tradicionales y cuidadores ambientales.
 
 ---
 

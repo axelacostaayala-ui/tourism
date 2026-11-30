@@ -11,7 +11,7 @@ Este script implementa:
 1. Vectorizador híbrido TF-IDF de N-gramas de palabras (1-2) y caracteres (3-5) +
    Clasificador Lineal Regularizado Multiclase con calibración Softmax entrenado
    sobre un corpus de consultas de viajeros en español mexicano.
-2. Reconocimiento de Entidades Territoriales (Municipios, Estaciones, Guardianes y POIs).
+2. Reconocimiento de Entidades Territoriales (Municipios, Estaciones, Mexamonsters y POIs).
 3. Generador de Pistas Gamificadas en Copla/Verso tradicional para los 12 POIs y
    recomendación contextual de comercios locales afiliados ('Bendiciones').
 4. Serialización del pipeline NLP en 'modelos/chatbot_nahual_nlp.pkl' y bitácora de
@@ -33,10 +33,10 @@ os.makedirs(PROCESSED_DIR, exist_ok=True)
 os.makedirs(MODELOS_DIR, exist_ok=True)
 
 
-# Base de Conocimiento Poética: Coplas y Acertijos del Nahual Guía por Nodo / Guardián
+# Base de Conocimiento Poética: Coplas y Acertijos del Nahual Guía por Nodo / Mexamonster
 COPLAS_NAHUAL = {
     "EST-01": {
-        "guardian": "Xinán (El Guardián de la Escarcha y el Volcán — Legendario)",
+        "mexamonster": "Xinán (El Mexamonster de la Escarcha y el Volcán — Legendario)",
         "municipio": "Zinacantepec",
         "copla_pista": (
             "«Donde el viento besa la nieve del gran Xinantécatl ancestral, "
@@ -51,7 +51,7 @@ COPLAS_NAHUAL = {
         "ruta_tren": "Baja en la Terminal Zinacantepec (EST-01) de El Insurgente; el centro histórico está a 10 min en transporte local o ciclovía."
     },
     "EST-03": {
-        "guardian": "Barrotépetl (El Espíritu Alfarero del Fuego y el Barro — Épico)",
+        "mexamonster": "Barrotépetl (El Espíritu Alfarero del Fuego y el Barro — Épico)",
         "municipio": "Metepec",
         "copla_pista": (
             "«Del barro rojo y el horno despierta una quimera alada, "
@@ -66,7 +66,7 @@ COPLAS_NAHUAL = {
         "ruta_tren": "Desciende en Estación Metepec (EST-03) sobre Av. Tecnológico; a 8 minutos conectas con el Barrio de Santiaguito y el Cerro de los Magueyes."
     },
     "EST-04": {
-        "guardian": "Acatl-Tule (La Ninfa de los Humedales — Épico)",
+        "mexamonster": "Acatl-Tule (La Ninfa de los Humedales — Épico)",
         "municipio": "Lerma",
         "copla_pista": (
             "«Entre espejos de agua dulce donde el ave migratoria anida, "
@@ -81,11 +81,11 @@ COPLAS_NAHUAL = {
         "ruta_tren": "Llega a Estación Lerma (EST-04); a solo 5-7 minutos se ubican el Templo de Santa Clara, el mirador del humedal y los talleres de tule."
     },
     "EST-02": {
-        "guardian": "Mosco Matlatzinca (El Centinela de los Portales — Raro)",
+        "mexamonster": "Mosco Matlatzinca (El Centinela de los Portales — Raro)",
         "municipio": "Toluca de Lerdo",
         "copla_pista": (
             "«Bajo el Hombre Sol de vidrio que ilumina el jardín inmortal, "
-            "extiende sus alas de colores el guardián del Cosmovitral; "
+            "extiende sus alas de colores el mexamonster del Cosmovitral; "
             "camina por los arcos eternos de Los Portales con fervor, "
             "y en el Museo del Alfeñique hallarás la dulzura y el color.»"
         ),
@@ -186,22 +186,22 @@ def construir_corpus_entrenamiento_nlp():
       1. PISTA_ACERTIJO_POI
       2. RECOMENDACION_GASTRONOMIA_CUPON
       3. TRANSPORTE_COMO_LLEGAR
-      4. LORE_HISTORIA_GUARDIAN
+      4. LORE_HISTORIA_MEXAMONSTER
       5. MODO_OFFLINE_Y_QR
       6. VENTANA_DEL_TIEMPO_HISTORIA
     """
     ejemplos = [
         # 1. PISTA_ACERTIJO_POI
-        ("dame una pista en verso para encontrar al guardián", "PISTA_ACERTIJO_POI"),
+        ("dame una pista en verso para encontrar al mexamonster", "PISTA_ACERTIJO_POI"),
         ("¿dónde están los códigos qr en zinacantepec?", "PISTA_ACERTIJO_POI"),
-        ("nahual dime un acertijo en rima para despertar al guardián de metepec", "PISTA_ACERTIJO_POI"),
+        ("nahual dime un acertijo en rima para despertar al mexamonster de metepec", "PISTA_ACERTIJO_POI"),
         ("¿qué puntos de interés debo visitar para desbloquear la carta?", "PISTA_ACERTIJO_POI"),
         ("ayúdame con la misión de exploración en las ciénegas de lerma", "PISTA_ACERTIJO_POI"),
         ("¿cuál es el acertijo de los portales y el cosmovitral en toluca?", "PISTA_ACERTIJO_POI"),
         ("quiero una copla para guiar mi camino hacia el árbol de la vida", "PISTA_ACERTIJO_POI"),
         ("¿qué lugares tengo que recorrer a pie en esta estación?", "PISTA_ACERTIJO_POI"),
         ("dime la rima secreta para hallar el taller de tule", "PISTA_ACERTIJO_POI"),
-        ("¿cómo despierto al guardián dormido de este pueblo?", "PISTA_ACERTIJO_POI"),
+        ("¿cómo despierto al mexamonster dormido de este pueblo?", "PISTA_ACERTIJO_POI"),
 
         # 2. RECOMENDACION_GASTRONOMIA_CUPON
         ("¿dónde puedo comer rico y barato con mi cupón de descuento?", "RECOMENDACION_GASTRONOMIA_CUPON"),
@@ -227,15 +227,15 @@ def construir_corpus_entrenamiento_nlp():
         ("¿qué estación conecta con el cablebús línea 3 en chapultepec?", "TRANSPORTE_COMO_LLEGAR"),
         ("¿cuáles son los horarios con menos gente para viajar en tren?", "TRANSPORTE_COMO_LLEGAR"),
 
-        # 4. LORE_HISTORIA_GUARDIAN
-        ("cuéntame la leyenda y el origen cultural del guardián xinán", "LORE_HISTORIA_GUARDIAN"),
-        ("¿quién es acatl-tule y por qué protege los humedales de lerma?", "LORE_HISTORIA_GUARDIAN"),
-        ("cuéntame por qué en los pueblos emergentes los guardianes son épicos y legendarios", "LORE_HISTORIA_GUARDIAN"),
-        ("explícame cómo funciona el sistema de rareza inversa del juego", "LORE_HISTORIA_GUARDIAN"),
-        ("¿qué significa barrotépetl y su relación con los árboles de la vida?", "LORE_HISTORIA_GUARDIAN"),
-        ("háblame de la herencia matlatzinca y la historia del guardián", "LORE_HISTORIA_GUARDIAN"),
-        ("¿qué espíritus guardianes habitan en el valle de toluca?", "LORE_HISTORIA_GUARDIAN"),
-        ("¿por qué en los lugares muy llenos el guardián está fatigado o común?", "LORE_HISTORIA_GUARDIAN"),
+        # 4. LORE_HISTORIA_MEXAMONSTER
+        ("cuéntame la leyenda y el origen cultural del mexamonster xinán", "LORE_HISTORIA_MEXAMONSTER"),
+        ("¿quién es acatl-tule y por qué protege los humedales de lerma?", "LORE_HISTORIA_MEXAMONSTER"),
+        ("cuéntame por qué en los pueblos emergentes los mexamonsters son épicos y legendarios", "LORE_HISTORIA_MEXAMONSTER"),
+        ("explícame cómo funciona el sistema de rareza inversa del juego", "LORE_HISTORIA_MEXAMONSTER"),
+        ("¿qué significa barrotépetl y su relación con los árboles de la vida?", "LORE_HISTORIA_MEXAMONSTER"),
+        ("háblame de la herencia matlatzinca y la historia del mexamonster", "LORE_HISTORIA_MEXAMONSTER"),
+        ("¿qué espíritus mexamonsters habitan en el valle de toluca?", "LORE_HISTORIA_MEXAMONSTER"),
+        ("¿por qué en los lugares muy llenos el mexamonster está fatigado o común?", "LORE_HISTORIA_MEXAMONSTER"),
 
         # 5. MODO_OFFLINE_Y_QR
         ("¿qué pasa si subo hacia el nevado de toluca y me quedo sin señal de internet?", "MODO_OFFLINE_Y_QR"),
@@ -257,9 +257,9 @@ def construir_corpus_entrenamiento_nlp():
 
 
 def detectar_nodo_entidad(texto):
-    """Detecta si el usuario menciona un municipio o guardián específico del corredor."""
+    """Detecta si el usuario menciona un municipio o mexamonster específico del corredor."""
     t = texto.lower()
-    # Priorizar nombres explícitos de municipios y guardianes antes de palabras secundarias
+    # Priorizar nombres explícitos de municipios y mexamonsters antes de palabras secundarias
     if any(k in t for k in ["metepec", "barrotépetl", "barrotepetl", "calvario", "árbol de la vida"]):
         return "EST-03"
     elif any(k in t for k in ["lerma", "acatl", "ciénega", "cienega", "humedal", "santa clara", "tultepec"]):
@@ -320,7 +320,7 @@ def responder_consulta_nahual(modelo_nlp, consulta_usuario):
 
     if intencion == "PISTA_ACERTIJO_POI":
         respuesta = (
-            f"🦊 [Nahual Guía - {info['municipio']}]: Escucha con atención el verso de {info['guardian']}: "
+            f"🦊 [Nahual Guía - {info['municipio']}]: Escucha con atención el verso de {info['mexamonster']}: "
             f"{info['copla_pista']}"
         )
     elif intencion == "RECOMENDACION_GASTRONOMIA_CUPON":
@@ -334,11 +334,11 @@ def responder_consulta_nahual(modelo_nlp, consulta_usuario):
             f"Viajar en el tren eléctrico evita hasta 8.4 kg de CO2 frente al auto particular. "
             f"Te recomiendo viajar entre 10:00 y 16:00 hrs para disfrutar sin filas."
         )
-    elif intencion == "LORE_HISTORIA_GUARDIAN":
+    elif intencion == "LORE_HISTORIA_MEXAMONSTER":
         respuesta = (
-            f"✨ [Nahual Guía - Sabiduría del Territorio]: En {info['municipio']} habita {info['guardian']}. "
+            f"✨ [Nahual Guía - Sabiduría del Territorio]: En {info['municipio']} habita {info['mexamonster']}. "
             f"Nuestro Sistema de Rareza Inversa premia a quienes visitan pueblos con capacidad disponible: "
-            f"entre menos saturado está el destino, más legendario es el Guardián y mayor tu descuento."
+            f"entre menos saturado está el destino, más legendario es el Mexamonster y mayor tu descuento."
         )
     elif intencion == "MODO_OFFLINE_Y_QR":
         respuesta = (
@@ -370,11 +370,11 @@ def main():
     modelo_nlp = entrenar_clasificador_nahual()
 
     consultas_prueba = [
-        "Nahual, dame un acertijo en rima para encontrar al guardián de Zinacantepec",
+        "Nahual, dame un acertijo en rima para encontrar al mexamonster de Zinacantepec",
         "¿Dónde podemos comer barbacoa o tlacoyos con descuento familiar en Metepec?",
         "¿En qué estación de El Insurgente me bajo para conocer los humedales de Lerma?",
         "¿Qué pasa si subo hacia el Nevado de Toluca y me quedo sin señal de internet?",
-        "Cuéntame por qué en los pueblos emergentes los guardianes son Épicos y Legendarios",
+        "Cuéntame por qué en los pueblos emergentes los mexamonsters son Épicos y Legendarios",
         "Quiero ver cómo lucía el antiguo mercado de Toluca antes de ser el Cosmovitral"
     ]
 

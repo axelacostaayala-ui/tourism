@@ -34,7 +34,7 @@ os.makedirs(KPIS_DIR, exist_ok=True)
 def cargar_datos():
     """Carga los datasets limpios del corredor y la telemetría."""
     estaciones = pd.read_csv(os.path.join(PROCESSED_DIR, "dataset_estaciones_el_insurgente.csv"))
-    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_guardianes.csv"
+    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_mexamonsters.csv"
     mexamonsters = pd.read_csv(os.path.join(PROCESSED_DIR, cat_file))
     pois = pd.read_csv(os.path.join(PROCESSED_DIR, "puntos_interes_pois.csv"))
     comercios = pd.read_csv(os.path.join(PROCESSED_DIR, "directorio_comercios_afiliados.csv"))
@@ -243,7 +243,7 @@ def crear_mapa_interactivo(df_estaciones, df_pois, df_comercios):
         html_poi = f"""
         <div style="font-family: Arial; width: 220px;">
             <h4 style="color: #2980b9; margin-bottom: 4px;">📍 POI: {row['nombre_poi']}</h4>
-            <b>Mexamonster:</b> {row.get('id_guardian', row.get('id_mexamonster', ''))}<br>
+            <b>Mexamonster:</b> {row.get('id_mexamonster', '')}<br>
             <b>Tipo:</b> {row['tipo_poi']}<br>
             <b>Misión:</b> {row['requerimiento_mision']}
         </div>
@@ -284,7 +284,7 @@ def crear_mapa_interactivo(df_estaciones, df_pois, df_comercios):
     mapa_html_path = os.path.join(CAMPANA_DIR, "mapa_interactivo_corredor_mexamonsters.html")
     mapa.save(mapa_html_path)
     # También guardar una copia en el nombre anterior para compatibilidad
-    mapa.save(os.path.join(CAMPANA_DIR, "mapa_interactivo_corredor_guardianes.html"))
+    # mapa guardado como mexamonsters
     print(f"[+] Mapa interactivo generado con éxito en:\n    {mapa_html_path}")
 
 def main():

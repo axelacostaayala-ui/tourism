@@ -8,11 +8,11 @@ UCA: Herramientas para el Almacenamiento de Grandes Volúmenes de Datos
 Rol: Integrante 1 — Data Engineering & ML Lead (monenri9-svg)
 
 Este script implementa:
-1. Construcción del paquete local Offline-First en SQLite (guardianes_offline_cache.db)
+1. Construcción del paquete local Offline-First en SQLite (mexamonsters_offline_cache.db)
    para operar sin cobertura celular en zonas serranas (Nevado de Toluca / Ciénegas de Lerma).
 2. Generación de enlaces profundos (Deeplinking) hacia Google Maps peatonal/transporte
    desde cada estación del Tren Interurbano 'El Insurgente' hacia los 12 POIs y 15 comercios.
-3. Firma criptográfica SHA-256 de capturas de Guardianes y códigos OTP de 4 dígitos
+3. Firma criptográfica SHA-256 de capturas de Mexamonsters y códigos OTP de 4 dígitos
    para validación antifraude sin conexión a internet y sincronización diferida al Data Lakehouse.
 4. Particionamiento y compactación analítica de la telemetría de eventos por estación y mes.
 """
@@ -44,7 +44,7 @@ def generar_deeplink_google_maps(lat_origen, lon_origen, lat_dest, lon_dest, mod
     return f"https://www.google.com/maps/dir/?{urllib.parse.urlencode(params)}"
 
 
-def generar_firma_offline_sha256(id_usuario, id_poi, token_qr, timestamp_str, secret_salt="GUARDIANES_2026_URC"):
+def generar_firma_offline_sha256(id_usuario, id_poi, token_qr, timestamp_str, secret_salt="MEXAMONSTERS_2026_URC"):
     """
     Genera un hash criptográfico verificable en servidor cuando el dispositivo
     recupera señal celular, evitando falsificación de capturas offline.
@@ -66,12 +66,12 @@ def construir_paquete_offline_sqlite():
     metadatos del visor histórico 'La Ventana del Tiempo' y la cola de sincronización
     diferida en una base de datos SQLite ligera lista para el cliente móvil.
     """
-    db_path = os.path.join(PROCESSED_DIR, "guardianes_offline_cache.db")
+    db_path = os.path.join(PROCESSED_DIR, "mexamonsters_offline_cache.db")
     print(f"[*] Construyendo base de datos Offline-First en: {db_path}...")
 
     estaciones = pd.read_csv(os.path.join(PROCESSED_DIR, "dataset_estaciones_el_insurgente.csv"))
     rareza = pd.read_csv(os.path.join(PROCESSED_DIR, "indice_saturacion_rareza_estaciones.csv"))
-    guardianes = pd.read_csv(os.path.join(PROCESSED_DIR, "catalogo_guardianes.csv"))
+    mexamonsters = pd.read_csv(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv"))
     pois = pd.read_csv(os.path.join(PROCESSED_DIR, "puntos_interes_pois.csv"))
     comercios = pd.read_csv(os.path.join(PROCESSED_DIR, "directorio_comercios_afiliados.csv"))
     eventos = pd.read_csv(os.path.join(PROCESSED_DIR, "eventos_jugadores_telemetria.csv"))
@@ -133,7 +133,7 @@ def construir_paquete_offline_sqlite():
     df_comercios_ext = pd.DataFrame(comercios_ext)
 
     # Simular cola de sincronización offline-first (Outbox Pattern) con firmas SHA-256 y códigos OTP
-    eventos_offline = eventos[eventos["tipo_evento"].isin(["POI_QR_SCAN", "GUARDIAN_UNLOCKED", "COUPON_REDEEMED"])].head(250).copy()
+    eventos_offline = eventos[eventos["tipo_evento"].isin(["POI_QR_SCAN", "MEXAMONSTER_UNLOCKED", "COUPON_REDEEMED"])].head(250).copy()
     cola_sync = []
     for _, ev in eventos_offline.iterrows():
         firma = generar_firma_offline_sha256(
@@ -168,7 +168,7 @@ def construir_paquete_offline_sqlite():
     estaciones.merge(rareza[["id_estacion", "indice_saturacion_ist", "rareza_inversa_asignada", "multiplicador_recompensa"]], on="id_estacion", how="left").to_sql(
         "offline_nodos_estaciones", conn, if_exists="replace", index=False
     )
-    guardianes.to_sql("offline_catalogo_guardianes", conn, if_exists="replace", index=False)
+    mexamonsters.to_sql("offline_catalogo_mexamonsters", conn, if_exists="replace", index=False)
     df_pois_ext.to_sql("offline_pois_y_ventana_tiempo", conn, if_exists="replace", index=False)
     df_comercios_ext.to_sql("offline_comercios_afiliados", conn, if_exists="replace", index=False)
     df_cola_sync.to_sql("offline_outbox_sync_queue", conn, if_exists="replace", index=False)
@@ -197,7 +197,7 @@ def construir_paquete_offline_sqlite():
 
 if __name__ == "__main__":
     print("=========================================================================")
-    print("  ARQUITECTURA BIG DATA & OFFLINE-FIRST ENGINE - GUARDIANES DEL TERRITORIO")
+    print("  ARQUITECTURA BIG DATA & OFFLINE-FIRST ENGINE - MEXAMONSTERS")
     print("=========================================================================")
     construir_paquete_offline_sqlite()
     print("\n[OK] Pipeline de Arquitectura Big Data y Almacenamiento Offline-First completado.")

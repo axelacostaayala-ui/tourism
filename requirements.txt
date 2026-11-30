@@ -1,4 +1,4 @@
-# Dependencias del Proyecto: Guardianes del Territorio
+# Dependencias del Proyecto: Mexamonsters
 # Licenciatura en Ciencias de Datos para Negocios (5to Semestre)
 
 pandas>=2.2.0

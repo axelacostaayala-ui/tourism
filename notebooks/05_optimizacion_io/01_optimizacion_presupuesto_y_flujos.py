@@ -47,7 +47,7 @@ def cargar_insumos_corredor():
     """Carga los catálogos procesados de estaciones, rareza inversa y comercios afiliados."""
     df_rareza = pd.read_csv(os.path.join(PROCESSED_DIR, "indice_saturacion_rareza_estaciones.csv"))
     df_comercios = pd.read_csv(os.path.join(PROCESSED_DIR, "directorio_comercios_afiliados.csv"))
-    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_guardianes.csv"
+    cat_file = "catalogo_mexamonsters.csv" if os.path.exists(os.path.join(PROCESSED_DIR, "catalogo_mexamonsters.csv")) else "catalogo_mexamonsters.csv"
     df_mexamonsters = pd.read_csv(os.path.join(PROCESSED_DIR, cat_file))
     return df_rareza, df_comercios, df_mexamonsters
 

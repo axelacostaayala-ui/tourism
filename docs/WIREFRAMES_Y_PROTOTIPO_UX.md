@@ -1,5 +1,5 @@
 # Kit de Wireframes y Especificación UX/UI del MVP Móvil
-## Proyecto: Guardianes del Territorio (Turismo Sostenible y Gamificación)
+## Proyecto: Mexamonsters (Turismo Sostenible y Gamificación)
 **Licenciatura en Ciencias de Datos para Negocios — 5to Semestre (Universidad Rosario Castellanos)**  
 **Área:** Experiencia de Usuario (UX), Diseño de Interacción (UI) y Mercadotecnia Digital  
 **Responsable:** Integrante 3 (Product & Growth / Marketing Lead)
@@ -32,8 +32,8 @@ Se ha implementado un prototipo funcional e interactivo en formato web responsiv
 * **Objetivo:** Orientar al viajero al bajar de la estación del tren ligero sin saturar su pantalla con mapas complejos ni publicidad invasiva.
 * **Componentes de Interfaz:**
   1. **Indicador de Estado Offline:** Etiqueta verde persistente en la cabecera (*"Modo Offline Activo"*) que confirma que todos los datos vectoriales y pistas operan desde la memoria local (SQLite/Hive).
-  2. **Radar Polar Interactivo:** Retícula concéntrica con barrido giratorio animado (conic-gradient) que sitúa al usuario en el centro y proyecta *blips* pulsantes de los Guardianes dormidos según su distancia geodésica.
-  3. **Insignia de Rareza Inversa:** Muestra si el Guardián detectado es *Legendario* (púrpura), *Épico* (rosa) o *Raro* (celeste), calculada por el modelo predictivo de Machine Learning.
+  2. **Radar Polar Interactivo:** Retícula concéntrica con barrido giratorio animado (conic-gradient) que sitúa al usuario en el centro y proyecta *blips* pulsantes de los Mexamonsters dormidos según su distancia geodésica.
+  3. **Insignia de Rareza Inversa:** Muestra si el Mexamonster detectado es *Legendario* (púrpura), *Épico* (rosa) o *Raro* (celeste), calculada por el modelo predictivo de Machine Learning.
   4. **Caja de Pistas del Nahual Guía:** Tarjeta mística con micro-avatar del nahual que despliega coplas líricas y adivinanzas históricas para guiar la búsqueda hacia monumentos o talleres.
 
 ---
@@ -54,7 +54,7 @@ Se ha implementado un prototipo funcional e interactivo en formato web responsiv
      * **Legendario (Zinacantepec - Xinán):** Bordes violeta místico con resplandor dorado y destellos de escarcha volcánica.
      * **Épico (Metepec - Barrotépetl / Lerma - Acatl-Tule):** Tonos fucsia y esmeralda con motivos de barro y tule.
      * **Raro (Toluca Centro - Mosco):** Tonos cian y azul vitral.
-  2. **Efecto de Shimmer & Flotación:** Capa de destello brillante en ángulo de 45° que se desplaza continuamente sobre el arte vectorial del Guardián simulando una carta física holográfica.
+  2. **Efecto de Shimmer & Flotación:** Capa de destello brillante en ángulo de 45° que se desplaza continuamente sobre el arte vectorial del Mexamonster simulando una carta física holográfica.
   3. **Matriz de Atributos de Impacto:**
      * *IST Rareza:* Valor numérico calculado por el algoritmo de Data Science.
      * *Comunidad:* Porcentaje de retorno local (100% comercio de barrio).

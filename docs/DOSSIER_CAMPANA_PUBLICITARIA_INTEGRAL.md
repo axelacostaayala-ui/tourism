@@ -73,7 +73,7 @@ En el marco del Problema Prototípico *"Turismo Inteligente Sustentable para Mé
 ## 2. Módulo 1: Branding e Identidad Visual de la Campaña (*Mexamonsters*)
 
 ### 2.1 Definición Formal de Marca y Propósito Social
-* **Nombre de Marca:** **Mexamonsters** (Nombre unificado de producto y campaña; se descarta cualquier referencia previa como "Guardianes").
+* **Nombre de Marca:** **Mexamonsters** (Nombre oficial y unificado de producto, juego y campaña publicitaria).
 * **Eslogan Oficial:** *"No viajes donde todos van; despierta a las criaturas que custodian nuestras raíces."*
 * **Propósito de Marca:** Empoderar a los viajeros urbanos para que redescubran el patrimonio biocultural del Estado de México, transformando el turismo masivo depredador en una experiencia lúdica de preservación, orgullo identitario y comercio justo comunitario.
 

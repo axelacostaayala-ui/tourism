@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guardianes del Territorio | Prototipo Interactivo MVP</title>
+  <title>Mexamonsters | Prototipo Interactivo MVP</title>
   <style>
     :root {
       --primary: #1e3a8a;
@@ -128,20 +128,20 @@
       justify-content: center;
     }
 
-    .guardian-selector-panel {
+    .mexamonster-selector-panel {
       margin-top: 20px;
       padding-top: 15px;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .guardian-pill-grid {
+    .mexamonster-pill-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
       margin-top: 10px;
     }
 
-    .guardian-btn {
+    .mexamonster-btn {
       padding: 8px 10px;
       border-radius: 8px;
       background: var(--surface);
@@ -154,7 +154,7 @@
       transition: all 0.2s ease;
     }
 
-    .guardian-btn:hover, .guardian-btn.selected {
+    .mexamonster-btn:hover, .mexamonster-btn.selected {
       border-color: var(--accent);
       background: rgba(245, 158, 11, 0.15);
       color: #fde68a;
@@ -366,7 +366,7 @@
       box-shadow: 0 0 15px #38bdf8;
     }
 
-    .radar-guardian-blip {
+    .radar-mexamonster-blip {
       position: absolute;
       width: 32px;
       height: 32px;
@@ -380,13 +380,13 @@
       transform: translate(45px, -50px);
     }
 
-    .radar-guardian-blip.legendary-blip {
+    .radar-mexamonster-blip.legendary-blip {
       background: rgba(139, 92, 246, 0.35);
       border: 2px solid #a855f7;
       box-shadow: 0 0 20px #8b5cf6;
     }
 
-    .radar-guardian-blip.epic-blip {
+    .radar-mexamonster-blip.epic-blip {
       background: rgba(236, 72, 153, 0.35);
       border: 2px solid #ec4899;
       box-shadow: 0 0 20px #ec4899;
@@ -917,7 +917,7 @@
   <!-- PANEL DE PRESENTACIÓN EJECUTIVA PARA EL PROFESOR / EVALUADOR -->
   <div class="presentation-panel">
     <span class="badge-uca">UCA: Mercadotecnia Digital &amp; UX · 5to Semestre URC</span>
-    <h1>Guardianes del Territorio</h1>
+    <h1>Mexamonsters</h1>
     <p><strong>Prototipo Interactivo del MVP Móvil</strong> para la redistribución sustentable de los flujos turísticos en el Corredor del Tren Insurgente.</p>
     
     <div class="flow-guide">
@@ -925,7 +925,7 @@
         <div class="flow-step-num">1</div>
         <div>
           <div style="font-size:0.82rem; font-weight:700;">Radar de Exploración &amp; El Nahual</div>
-          <div style="font-size:0.72rem; color:var(--text-muted);">Detección de Guardianes dormidos y pistas en verso.</div>
+          <div style="font-size:0.72rem; color:var(--text-muted);">Detección de Mexamonsters dormidos y pistas en verso.</div>
         </div>
       </div>
 
@@ -962,20 +962,20 @@
       </div>
     </div>
 
-    <!-- SELECTOR DE GUARDIÁN PILOTO -->
-    <div class="guardian-selector-panel">
-      <div style="font-size:0.78rem; font-weight:700; color:#cbd5e1;">Seleccionar Guardián Piloto a Probar:</div>
-      <div class="guardian-pill-grid">
-        <button class="guardian-btn selected" onclick="selectGuardian('xinan')">
+    <!-- SELECTOR DE MEXAMONSTER PILOTO -->
+    <div class="mexamonster-selector-panel">
+      <div style="font-size:0.78rem; font-weight:700; color:#cbd5e1;">Seleccionar Mexamonster Piloto a Probar:</div>
+      <div class="mexamonster-pill-grid">
+        <button class="mexamonster-btn selected" onclick="selectMexamonster('xinan')">
           ❄️ <strong>Xinán</strong><br><small style="color:#c084fc;">Legendario · Zinacantepec</small>
         </button>
-        <button class="guardian-btn" onclick="selectGuardian('barrotepetl')">
+        <button class="mexamonster-btn" onclick="selectMexamonster('barrotepetl')">
           🏺 <strong>Barrotépetl</strong><br><small style="color:#f472b6;">Épico · Metepec</small>
         </button>
-        <button class="guardian-btn" onclick="selectGuardian('acatl')">
+        <button class="mexamonster-btn" onclick="selectMexamonster('acatl')">
           🪷 <strong>Acatl-Tule</strong><br><small style="color:#f472b6;">Épico · Lerma</small>
         </button>
-        <button class="guardian-btn" onclick="selectGuardian('mosco')">
+        <button class="mexamonster-btn" onclick="selectMexamonster('mosco')">
           ✨ <strong>Mosco</strong><br><small style="color:#38bdf8;">Raro · Toluca Centro</small>
         </button>
       </div>
@@ -1024,7 +1024,7 @@
           <div class="radar-sweep"></div>
           <div class="radar-user-pin"></div>
           
-          <div id="radar-blip" class="radar-guardian-blip legendary-blip" onclick="switchPhoneTab('tab-mission', 1)">
+          <div id="radar-blip" class="radar-mexamonster-blip legendary-blip" onclick="switchPhoneTab('tab-mission', 1)">
             <span class="blip-icon" id="txt-blip-icon">❄️</span>
           </div>
         </div>
@@ -1115,7 +1115,7 @@
       <div id="view-card" class="screen-view">
         <div style="text-align:center; margin-bottom:8px;">
           <span style="font-size:0.68rem; color:#34d399; font-weight:800; letter-spacing:1px;">¡MISIÓN COMPLETADA!</span>
-          <h2 style="font-size:1.05rem; font-weight:800; color:white;">El Guardián ha Despertado</h2>
+          <h2 style="font-size:1.05rem; font-weight:800; color:white;">El Mexamonster ha Despertado</h2>
         </div>
 
         <div class="card-reveal-container">
@@ -1128,10 +1128,10 @@
               <span id="card-origin" class="card-origin-tag">Zinacantepec, Edomex</span>
             </div>
 
-            <!-- Arte Vectorial del Guardián -->
+            <!-- Arte Vectorial del Mexamonster -->
             <div class="card-art-box" id="card-art-container">
               <!-- Arte SVG Dinámico -->
-              <svg id="svg-guardian-art" viewBox="0 0 100 100">
+              <svg id="svg-mexamonster-art" viewBox="0 0 100 100">
                 <!-- Coyote de Escarcha Xinán -->
                 <polygon points="50,15 65,38 82,30 75,55 88,75 60,78 50,92 40,78 12,75 25,55 18,30 35,38" fill="#818cf8" stroke="#e0e7ff" stroke-width="2"/>
                 <circle cx="42" cy="48" r="4" fill="#38bdf8"/>
@@ -1144,7 +1144,7 @@
 
             <div class="card-footer">
               <div class="card-name" id="card-txt-name">Xinán</div>
-              <div class="card-subtitle" id="card-txt-sub">El Guardián de la Escarcha y el Volcán</div>
+              <div class="card-subtitle" id="card-txt-sub">El Mexamonster de la Escarcha y el Volcán</div>
               
               <div class="card-stats-grid">
                 <div>
@@ -1316,11 +1316,11 @@
 
 <!-- SCRIPT DE INTERACTIVIDAD DEL PROTOTIPO -->
 <script>
-  // BASE DE DATOS LOCAL DE LOS 4 GUARDIANES PILOTO
-  const GUARDIANES_DATA = {
+  // BASE DE DATOS LOCAL DE LOS 4 MEXAMONSTERS PILOTO
+  const MEXAMONSTERS_DATA = {
     xinan: {
       name: "Xinán",
-      title: "El Guardián de la Escarcha y el Volcán",
+      title: "El Mexamonster de la Escarcha y el Volcán",
       station: "EST-01 Zinacantepec",
       rarity: "Legendario ★★★★",
       rarityClass: "card-legendary",
@@ -1430,7 +1430,7 @@
     }
   };
 
-  let currentGuardianKey = "xinan";
+  let currentMexamonsterKey = "xinan";
 
   // Cambio de pestaña en el celular
   function switchPhoneTab(tabId, stepIndex) {
@@ -1458,13 +1458,13 @@
     }
   }
 
-  // Selección de Guardián
-  function selectGuardian(key) {
-    currentGuardianKey = key;
-    const g = GUARDIANES_DATA[key];
+  // Selección de Mexamonster
+  function selectMexamonster(key) {
+    currentMexamonsterKey = key;
+    const g = MEXAMONSTERS_DATA[key];
 
     // Actualizar botones de selector
-    document.querySelectorAll('.guardian-btn').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('.mexamonster-btn').forEach(b => b.classList.remove('selected'));
     event.currentTarget.classList.add('selected');
 
     // Actualizar Pantalla 1: Radar
@@ -1475,7 +1475,7 @@
     document.getElementById('txt-nahual-verse').innerText = g.verse;
     
     const blip = document.getElementById('radar-blip');
-    blip.className = "radar-guardian-blip " + g.blipClass;
+    blip.className = "radar-mexamonster-blip " + g.blipClass;
 
     // Actualizar Pantalla 2: Misión
     document.getElementById('txt-mission-title').innerText = "Misión: El Despertar de " + g.name;
@@ -1495,7 +1495,7 @@
     document.getElementById('card-txt-name').innerText = g.name;
     document.getElementById('card-txt-sub').innerText = g.title;
     document.getElementById('c-stat-ist').innerText = g.ist;
-    document.getElementById('svg-guardian-art').innerHTML = g.artSvg;
+    document.getElementById('svg-mexamonster-art').innerHTML = g.artSvg;
 
     // Actualizar Pantalla 4: Wallet
     document.getElementById('wallet-txt-title').innerText = "Bendición de " + g.name;

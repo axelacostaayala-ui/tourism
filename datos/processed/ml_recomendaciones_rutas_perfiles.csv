@@ -1,4 +1,4 @@
-perfil_viajero,id_estacion,destino_guardian,afinidad_coseno,ist_predicho_fin_semana,score_recomendacion_sustentable,circuito_pois_sugerido,bendicion_comercial_sugerida,ranking_para_perfil
+perfil_viajero,id_estacion,destino_mexamonster,afinidad_coseno,ist_predicho_fin_semana,score_recomendacion_sustentable,circuito_pois_sugerido,bendicion_comercial_sugerida,ranking_para_perfil
 Adulto Mayor,EST-02,Toluca Centro (Mosco Matlatzinca - Raro),0.9997,0.464,0.8606,Cosmovitral Jardín Botánico -> Los Portales -> Museo del Alfeñique,Chorizos Los Portales & Dulcería San José (10% OFF),1
 Adulto Mayor,EST-03,Metepec (Barrotépetl - Épico),0.9773,0.487,0.838,Mercado Artesanal -> Taller Familia Soteno -> Capilla del Calvario,Taller Familia Soteno & Fonda Doña Lupe (15% OFF),2
 Adulto Mayor,EST-04,Lerma (Acatl-Tule - Épico),0.9483,0.49,0.8168,Mirador Ciénegas de Lerma -> Taller de Tule San Pedro -> Templo Santa Clara,Cestería de Tule La Laguna & Rincón Mexiquense (20% OFF),3

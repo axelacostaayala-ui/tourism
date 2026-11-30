@@ -515,7 +515,7 @@ def motor_recomendacion_rutas_sustentables(df_pred_escenarios):
         "Turista Cultural / Internacional": [0.40, 1.00, 0.85, 0.75, 0.95, 0.50]
     }
 
-    rutas_guardianes = {
+    rutas_mexamonsters = {
         "EST-01": {
             "destino": "Zinacantepec (Xinán - Legendario)",
             "vector": [1.00, 0.55, 0.85, 0.40, 0.75, 0.95],
@@ -548,7 +548,7 @@ def motor_recomendacion_rutas_sustentables(df_pred_escenarios):
     recomendaciones = []
     for nombre_perfil, vec_u in perfiles_usuarios.items():
         u = np.array(vec_u, dtype=float)
-        for est_id, info_r in rutas_guardianes.items():
+        for est_id, info_r in rutas_mexamonsters.items():
             r = np.array(info_r["vector"], dtype=float)
             sim_coseno = float(np.dot(u, r) / (np.linalg.norm(u) * np.linalg.norm(r)))
             ist_nodo = ist_sabado.get(est_id, 0.30)
@@ -557,7 +557,7 @@ def motor_recomendacion_rutas_sustentables(df_pred_escenarios):
             recomendaciones.append({
                 "perfil_viajero": nombre_perfil,
                 "id_estacion": est_id,
-                "destino_guardian": info_r["destino"],
+                "destino_mexamonster": info_r["destino"],
                 "afinidad_coseno": round(sim_coseno, 4),
                 "ist_predicho_fin_semana": round(ist_nodo, 3),
                 "score_recomendacion_sustentable": round(score_sustentable, 4),
@@ -660,7 +660,7 @@ def generar_visualizaciones_ml(df_metricas, mejor_mod, prep, y_test, y_pred_test
 
     # FIGURA 12: Matriz del Motor de Recomendación de Rutas
     fig, ax = plt.subplots(figsize=(11, 5.5))
-    piv_rec = df_rec.pivot(index="perfil_viajero", columns="destino_guardian", values="score_recomendacion_sustentable")
+    piv_rec = df_rec.pivot(index="perfil_viajero", columns="destino_mexamonster", values="score_recomendacion_sustentable")
 
     sns.heatmap(piv_rec, annot=True, fmt=".3f", cmap="YlGnBu", cbar_kws={"label": "Score Híbrido Sustentable (Afinidad + Baja Saturación)"}, linewidths=1.0, ax=ax)
     ax.set_title("MOTOR DE RECOMENDACIÓN DE RUTAS PERSONALIZADAS (BUYER PERSONA vs. GUARDIÁN)\nScore Híbrido: 70% Similitud Coseno de Preferencias + 30% Premio por Capacidad Disponible (1 - IST)", fontsize=11.5, fontweight="bold", pad=14)
@@ -695,7 +695,7 @@ def main():
 
     print("\n--- TOP RECOMENDACIONES DE RUTA POR BUYER PERSONA (RANK #1) ---")
     top1 = df_rec[df_rec["ranking_para_perfil"] == 1]
-    print(top1[["perfil_viajero", "destino_guardian", "score_recomendacion_sustentable", "circuito_pois_sugerido"]].to_string(index=False))
+    print(top1[["perfil_viajero", "destino_mexamonster", "score_recomendacion_sustentable", "circuito_pois_sugerido"]].to_string(index=False))
 
     generar_visualizaciones_ml(df_metricas, mejor_mod, prep, y_test, y_pred_test, df_pred_escenarios, df_rec)
     print("\n[OK] Pipeline de Aprendizaje de Máquina finalizado exitosamente.")

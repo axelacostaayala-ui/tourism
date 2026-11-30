@@ -10,7 +10,7 @@
 >   * [`notebooks/01_big_data_etl/02_arquitectura_sqlite_offline_sync.py`](../notebooks/01_big_data_etl/02_arquitectura_sqlite_offline_sync.py)  
 > * **Bases de Datos Generadas:**  
 >   * [`datos/processed/turismo_mexico_temporadas.db`](../datos/processed/turismo_mexico_temporadas.db) (Histórico Macro CETM 1995–2024)  
->   * [`datos/processed/guardianes_offline_cache.db`](../datos/processed/guardianes_offline_cache.db) (Paquete Móvil Offline-First y Cola Outbox SHA-256)
+>   * [`datos/processed/mexamonsters_offline_cache.db`](../datos/processed/mexamonsters_offline_cache.db) (Paquete Móvil Offline-First y Cola Outbox SHA-256)
 
 ---
 
@@ -40,7 +40,7 @@ flowchart TD
     end
 
     subgraph Edge["2. Capa Edge Móvil (Offline-First Client)"]
-        E1[("SQLite Local Cache\nguardianes_offline_cache.db")]
+        E1[("SQLite Local Cache\nmexamonsters_offline_cache.db")]
         E2["Validador Geofencing (50m)\n+ Firma Criptográfica SHA-256"]
         E3["Cola Outbox de Sincronización\n(offline_outbox_sync_queue)"]
     end
@@ -78,7 +78,7 @@ flowchart TD
 
 ### 3.2 Motor Edge Offline-First y Validación Criptográfica (`02_arquitectura_sqlite_offline_sync.py`)
 Para garantizar que el viajero pueda explorar sin conexión a internet y que los comercios locales validen descuentos sin terminales bancarias:
-* **Base de Datos Embebida (`guardianes_offline_cache.db`, $108\text{ KB}$):** Almacena localmente las 7 estaciones, los 4 Mexamonsters, los 12 POIs con radio de *geofencing* de $50\text{ metros}$, los 15 comercios afiliados y las fotografías/metadatos históricos del módulo **"La Ventana del Tiempo"**.
+* **Base de Datos Embebida (`mexamonsters_offline_cache.db`, $108\text{ KB}$):** Almacena localmente las 7 estaciones, los 4 Mexamonsters, los 12 POIs con radio de *geofencing* de $50\text{ metros}$, los 15 comercios afiliados y las fotografías/metadatos históricos del módulo **"La Ventana del Tiempo"**.
 * **Enlaces Profundos Universales (*Google Maps Deeplinking*):** Cada POI y comercio incluye una URL precalculada (`https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=walking`) exportada en [`pois_enriquecidos_deeplinks_ventana_tiempo.csv`](../datos/processed/pois_enriquecidos_deeplinks_ventana_tiempo.csv).
 * **Firma Antifraude SHA-256 y Patrón *Outbox*:** Cuando un jugador desbloquea un Mexamonster o redime un cupón sin cobertura celular, el evento se firma localmente mediante:
   $$\text{Firma}_{\text{SHA-256}} = \text{SHA256}(\text{ID\_Usuario} \parallel \text{ID\_POI} \parallel \text{Token\_QR} \parallel \text{Timestamp} \parallel \text{Salt\_Secreto})$$
@@ -104,7 +104,7 @@ En respuesta al dilema planteado en el Incidente Crítico sobre si debe almacena
 ## 5. 💡 Respuestas a las Preguntas del Incidente Crítico (UCA Almacenamiento de Grandes Volúmenes)
 
 ### 1. ¿Cómo podría una arquitectura de Big Data contribuir a evitar que la saturación turística simplemente se traslade de un destino a otro?
-Una arquitectura estática solo diagnostica el pasado; en cambio, nuestra arquitectura **Data Lakehouse + Edge Sync** actualiza continuamente la tabla `lakehouse_gold_particiones_telemetria` con los escaneos QR y canjes por nodo. Cuando la afluencia en un destino emergente (como Zinacantepec o Lerma) se aproxima al umbral de su capacidad de carga mensual, el pipeline alimenta en automático al **Algoritmo de Rareza Inversa**, el cual ajusta la categoría del Guardián y reduce la pauta publicitaria dirigida a ese municipio en tiempo real, deteniendo el flujo antes de que ocurra una sobrecarga.
+Una arquitectura estática solo diagnostica el pasado; en cambio, nuestra arquitectura **Data Lakehouse + Edge Sync** actualiza continuamente la tabla `lakehouse_gold_particiones_telemetria` con los escaneos QR y canjes por nodo. Cuando la afluencia en un destino emergente (como Zinacantepec o Lerma) se aproxima al umbral de su capacidad de carga mensual, el pipeline alimenta en automático al **Algoritmo de Rareza Inversa**, el cual ajusta la categoría del Mexamonster y reduce la pauta publicitaria dirigida a ese municipio en tiempo real, deteniendo el flujo antes de que ocurra una sobrecarga.
 
 ### 2. ¿Qué riesgos pueden surgir al almacenar información que permita identificar patrones de movilidad o comportamiento de los turistas?
 1. **Riesgo de Re-identificación y Vigilancia:** Almacenar trayectorias GPS continuas permite inferir domicilios, nivel socioeconómico y hábitos personales de las familias. Por ello aplicamos **Privacidad por Diseño (*Privacy by Design*)**: validación de proximidad en el borde (*Edge Geofencing* dentro del teléfono) y descarte inmediato de coordenadas crudas fuera de los Puntos de Interés.
@@ -113,7 +113,7 @@ Una arquitectura estática solo diagnostica el pasado; en cambio, nuestra arquit
 ### 3. ¿Qué herramientas o tecnologías de Big Data podrían utilizarse para resolver el problema planteado? ¿Qué función tendría cada una dentro de la arquitectura?
 * **Apache Kafka / Redpanda (Ingesta Streaming):** Recepción asíncrona de eventos de telemetría móvil y validaciones QR cuando los dispositivos se conectan a la red en las estaciones del tren.
 * **PostgreSQL + PostGIS (Almacenamiento Relacional y Geoespacial - Capa Silver):** Ejecución de consultas espaciales (`ST_DWithin`) para validar geocercas de 50 metros alrededor de los POIs y almacenar el catálogo de comercios del DENUE.
-* **SQLite Embebido (Capa Edge Offline-First):** Base de datos transaccional local en el dispositivo móvil (`guardianes_offline_cache.db`) que garantiza operación sin señal celular en montaña y humedales.
+* **SQLite Embebido (Capa Edge Offline-First):** Base de datos transaccional local en el dispositivo móvil (`mexamonsters_offline_cache.db`) que garantiza operación sin señal celular en montaña y humedales.
 * **Formato Columnar Parquet / DuckDB / Spark (Capa Gold Analítica):** Almacenamiento comprimido y particionado por año/mes y estación para alimentar los modelos de Machine Learning (`scikit-learn`/NumPy), las 10,000 simulaciones Monte Carlo y el solver de Investigación de Operaciones (`HiGHS`).
 
 ---

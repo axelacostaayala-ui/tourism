@@ -38,14 +38,14 @@ Ubicado en las mamparas de cristal de los andenes centrales de las estaciones **
 
 ```
 ┌───────────────────────────────────────────────────────┐
-│ [LOGOTIPO TREN]             [LOGO GUARDIANES DEL TERR.]│
+│ [LOGOTIPO TREN]             [LOGO MEXAMONSTERS]│
 │                                                       │
 │             ¿A DÓNDE VAS ESTE DOMINGO?                │
 │                                                       │
 │   ┌───────────────────────────────────────────────┐   │
 │   │                                               │   │
 │   │             [ILUSTRACIÓN VECTORIAL            │   │
-│   │             DEL GUARDIÁN XINÁN EN             │   │
+│   │             DEL MEXAMONSTER XINÁN EN             │   │
 │   │              MICROANIMACIÓN 2D]               │   │
 │   │                                               │   │
 │   │        "El Legendario de Zinacantepec"        │   │
@@ -69,7 +69,7 @@ Ubicado en las mamparas de cristal de los andenes centrales de las estaciones **
 * **Resolución:** Full HD Vertical (1080 x 1920 píxeles, 60 fps).
 * **Tipografía Principal:** Montserrat ExtraBold (Títulos a 72 pt) y Open Sans SemiBold (Cuerpo a 32 pt) para garantizar legibilidad a más de 4 metros de distancia bajo la iluminación artificial del andén.
 * **Cromática:** Contraste reforzado WCAG AAA (Fondo Azul Marino `#090d16`, textos Blanco puro `#ffffff` y acentos Oro `#f59e0b` y Celeste `#38bdf8`).
-* **Código QR Inteligente:** Tamaño físico de 25 x 25 cm con URL dinámica UTM (`https://guardianes.mx/qr?origen=est-santafe&medio=mupi-anden`) para medir la atribución exacta de descargas por andén en el pipeline de datos.
+* **Código QR Inteligente:** Tamaño físico de 25 x 25 cm con URL dinámica UTM (`https://mexamonsters.mx/qr?origen=est-santafe&medio=mupi-anden`) para medir la atribución exacta de descargas por andén en el pipeline de datos.
 
 ---
 
@@ -82,7 +82,7 @@ Instalado en los torniquetes de salida de las estaciones intermedias (**Zinacant
 #### A. Vestíbulo Estación Zinacantepec (EST-01):
 * **Titular Principal:** *"¡Bienvenido al Territorio del Xinantécatl!"*
 * **Llamado de Acción Gamificado:**  
-  *"Xinán duerme a 340 metros de esta salida. Camina hacia el Museo Virreinal de San Miguel, escanea la Pila Bautismal y despierta al Guardián Legendario."*
+  *"Xinán duerme a 340 metros de esta salida. Camina hacia el Museo Virreinal de San Miguel, escanea la Pila Bautismal y despierta al Mexamonster Legendario."*
 * **Incentivo Local:**  
   *"Al despertar a Xinán, recibe un 15% de descuento directo en barbacoa tradicional de hoyo en 'El Rinconcito Serrano' y pan de fiesta en Panadería San Miguel."*
 * **Integración de Movilidad Sustentable:** Indicador de pasos a pie (8 min) y ruta de combis locales con tarifa oficial de $12 MXN.
@@ -114,13 +114,13 @@ Ubicados a la altura de la vista de los pasajeros sentados en los vagones eléct
 │                                                                   │
 │ ¿Sabías que viajar en este tren evita 7.6 kg de CO₂ frente a un   │
 │ coche particular y que en la próxima parada puedes desbloquear un │
-│ Guardián cultural que te invita la botana?                        │
+│ Mexamonster cultural que te invita la botana?                        │
 │                                                                   │
 │ 1. Abre tu cámara y escanea el código del asiento.                │
 │ 2. Activa tu radar (funciona sin consumir tus datos).             │
 │ 3. Convierte tu viaje en una aventura comunitaria.                │
 │                                                                   │
-│ [QR DESCARGA RÁPIDA]        GUARDIANES DEL TERRITORIO             │
+│ [QR DESCARGA RÁPIDA]        MEXAMONSTERS             │
 │                             La app que descentraliza el turismo   │
 └───────────────────────────────────────────────────────────────────┘
 ```

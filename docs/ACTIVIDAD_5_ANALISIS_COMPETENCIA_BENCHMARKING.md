@@ -39,7 +39,7 @@ Para estructurar un diagnóstico riguroso, la teoría del posicionamiento y segm
 
 En el marco de la **Ciencia de Datos para Negocios**, el análisis de la competencia trasciende la simple descripción cualitativa para convertirse en un **ejercicio de detección de patrones y benchmarking paramétrico**. Investigar de forma exhaustiva las cuatro dimensiones que componen a cada competidor —su oferta comercial, su reputación en tiendas de aplicaciones, su identidad visual de marca y sus mecanismos de captación— permite desvelar las vulnerabilidades del mercado: costos ocultos, comisiones abusivas para microcomercios, saturación publicitaria, desconexión comunitaria y fallas de accesibilidad.
 
-Para *Guardianes del Territorio (Mexamosters)*, este estudio de benchmarking constituye el fundamento empírico para trazar sus **factores de diferenciación radical**: capitalizar las fallas éticas y técnicas de la competencia global para construir una alternativa que fusiona el entretenimiento digital con la justicia económica local y la sustentabilidad ambiental.
+Para *Mexamonsters*, este estudio de benchmarking constituye el fundamento empírico para trazar sus **factores de diferenciación radical**: capitalizar las fallas éticas y técnicas de la competencia global para construir una alternativa que fusiona el entretenimiento digital con la justicia económica local y la sustentabilidad ambiental.
 
 ---
 
@@ -279,9 +279,9 @@ A continuación, se presenta la investigación detallada de los 6 competidores s
 
 ## 3. 📊 Matriz Comparativa de Benchmarking Competitivo
 
-La siguiente matriz sintetiza los atributos analizados de los 6 competidores frente a **Guardianes del Territorio (Mexamosters)**, evidenciando las ventajas competitivas de nuestra propuesta:
+La siguiente matriz sintetiza los atributos analizados de los 6 competidores frente a **Mexamonsters**, evidenciando las ventajas competitivas de nuestra propuesta:
 
-| Criterio de Comparación | Pokémon GO (Directa) | Geocaching (Directa) | TripAdvisor (Indirecta) | Civitatis (Indirecta) | Cuponatic (Sustituta) | Centro Comercial (Sustituta) | Guardianes del Territorio (Mexamosters) |
+| Criterio de Comparación | Pokémon GO (Directa) | Geocaching (Directa) | TripAdvisor (Indirecta) | Civitatis (Indirecta) | Cuponatic (Sustituta) | Centro Comercial (Sustituta) | Mexamonsters |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Mecánica Lúdica** | Monster-collecting 3D | Búsqueda GPS real | Ninguna (Reseñas) | Ninguna (Tours guiados) | Ninguna (Ofertas) | Ninguna (Consumo) | **Cartas Vivas 2D (Rareza Inversa)** |
 | **Impacto en Economía Local** | Nulo (Patrocinios B2B globales) | Nulo (Comunidad cerrada) | Marginal (Sesgo a grandes cadenas) | Bajo (15-25% comisión a agencias) | Negativo (20-35% comisión leonina) | Nulo (Franquicias transnacionales) | **Directo (100% derrama a fondas/artesanos sin comisiones)** |
@@ -353,17 +353,17 @@ El análisis psicológico y conductual revela que los consumidores de estos prod
 
 ---
 
-### 🛡️ 4.4 DIFERENCIARSE: Factores Diferenciales Radicales de "Guardianes del Territorio"
+### 🛡️ 4.4 DIFERENCIARSE: Factores Diferenciales Radicales de "Mexamonsters"
 
-Frente a las contradicciones y vacíos éticos del mercado, *Guardianes del Territorio (Mexamosters)* se posiciona como una **innovación disruptiva de triple impacto (social, lúdico y ambiental)** fundamentada en cinco pilares diferenciales irreplicables por la competencia:
+Frente a las contradicciones y vacíos éticos del mercado, *Mexamonsters* se posiciona como una **innovación disruptiva de triple impacto (social, lúdico y ambiental)** fundamentada en cinco pilares diferenciales irreplicables por la competencia:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│             MATRIZ DE DIFERENCIACIÓN RADICAL: GUARDIANES DEL TERRITORIO                │
+│             MATRIZ DE DIFERENCIACIÓN RADICAL: MEXAMONSTERS                │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 
  1. SISTEMA DE RAREZA INVERSA ──► La física del juego premia la descentralización:
-                                  Menor saturación turística = Guardianes más legendarios.
+                                  Menor saturación turística = Mexamonsters más legendarios.
 
  2. DERRAMA ECONÓMICA PURA    ──► Módulo Sin Hardware: Código OTP de 4 dígitos verbal.
                                   Cero comisiones bancarias; 100% del pago para el artesano.
@@ -379,7 +379,7 @@ Frente a las contradicciones y vacíos éticos del mercado, *Guardianes del Terr
 ```
 
 1. **El Algoritmo de Rareza Inversa como Mandato de Negocio:**  
-   Mientras Pokémon GO y TripAdvisor premian y saturan aún más a los lugares que ya están llenos, nuestro sistema invierte matemáticamente la recompensa turística: en destinos saturados (IST > 0.75) los guardianes son Comunes y fatigados; mientras que en comunidades emergentes y pueblos con encanto (IST < 0.35 como Zinacantepec y Lerma), despiertan los Guardianes Legendarios con las Bendiciones más generosas. La gamificación se pone por primera vez al servicio de la justicia territorial.
+   Mientras Pokémon GO y TripAdvisor premian y saturan aún más a los lugares que ya están llenos, nuestro sistema invierte matemáticamente la recompensa turística: en destinos saturados (IST > 0.75) los mexamonsters son Comunes y fatigados; mientras que en comunidades emergentes y pueblos con encanto (IST < 0.35 como Zinacantepec y Lerma), despiertan los Mexamonsters Legendarios con las Bendiciones más generosas. La gamificación se pone por primera vez al servicio de la justicia territorial.
 2. **Economía Popular Sin Fricción Tecnológica (Cero Comisiones):**  
    Frente a Cuponatic (comisión del 30%) y terminales bancarias que excluyen al comercio informal, nuestro Módulo de Comercio Sin Hardware permite que la doña de las gorditas o el maestro alfarero validen un descuento de $65 pesos simplemente escuchando el código alfanumérico de 4 dígitos (`BND-4821`) dictado por el cliente o mirando la pantalla del celular. El dinero se queda íntegro en la economía de la comunidad.
 3. **Estética 2D Identitaria Ligera (Respeto al Teléfono del Usuario):**  
@@ -387,7 +387,7 @@ Frente a las contradicciones y vacíos éticos del mercado, *Guardianes del Terr
 4. **Resiliencia Operativa Offline-First:**  
    La aplicación no se cuelga en serranías ni en conventos fríos. El viajero descarga su guía de exploración en la estación del tren y puede caminar horas validando códigos QR y pistas en rima del Nahual Guía sin gastar un solo megabyte de su plan telefónico.
 5. **Turismo Regenerativo y Descarbonización Medible:**  
-   A diferencia del paseo en automóvil a un centro comercial, *Guardianes del Territorio* premia al viajero que utiliza el Tren Interurbano Eléctrico y camina a pie, certificando en su perfil los kilogramos de $CO_2$ evitados (más de 7 kg por recorrido) y bloqueando algorítmicamente las misiones cuando un santuario natural (como las Ciénegas de Lerma) alcanza su límite máximo de capacidad de carga biológica.
+   A diferencia del paseo en automóvil a un centro comercial, *Mexamonsters* premia al viajero que utiliza el Tren Interurbano Eléctrico y camina a pie, certificando en su perfil los kilogramos de $CO_2$ evitados (más de 7 kg por recorrido) y bloqueando algorítmicamente las misiones cuando un santuario natural (como las Ciénegas de Lerma) alcanza su límite máximo de capacidad de carga biológica.
 
 ---
 

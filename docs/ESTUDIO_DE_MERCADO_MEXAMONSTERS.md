@@ -2,7 +2,7 @@
 
 > **UCA:** Mercadotecnia Digital  
 > **Actividad 3:** ESTUDIO DE MERCADO  
-> **Proyecto:** Mexamonsters (anteriormente *Guardianes del Territorio*)  
+> **Proyecto:** Mexamonsters (anteriormente *Mexamonsters*)  
 > **Integrantes del Equipo:**  
 > • **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)  
 > • **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
