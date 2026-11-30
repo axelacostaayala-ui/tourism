@@ -1,0 +1,16 @@
+id_comercio,nombre_comercio,categoria,municipio,id_estacion,capacidad_mensual,canjes_media,ci_95_inf,ci_95_sup,prob_saturacion_pct,nivel_riesgo
+COM-01,Fonda y Barbacoa El Rinconcito Serrano,Gastronomía Tradicional,Zinacantepec,EST-01,480,97.7,42.7,180.0,0.0,Seguro / Óptimo
+COM-02,Panadería Tradicional San Miguel,Alimentos y Bebidas,Zinacantepec,EST-01,520,97.5,43.1,179.4,0.0,Seguro / Óptimo
+COM-03,Cooperativa Ecoturística Raíces del Xinantécatl,Ecoturismo y Guías,Zinacantepec,EST-01,260,97.6,42.3,178.8,0.05,Seguro / Óptimo
+COM-04,Taller Artesanal Familia Soteno,Artesanías y Alfarería,Metepec,EST-03,310,87.8,39.2,158.3,0.0,Seguro / Óptimo
+COM-05,Bar Tradicional 2 de Abril (La Garañona),Gastronomía y Bebidas,Metepec,EST-03,420,87.8,39.7,158.6,0.0,Seguro / Óptimo
+COM-06,Café Cultural El Cerrojo,Cafetería y Cultura,Metepec,EST-03,450,88.0,39.4,161.3,0.0,Seguro / Óptimo
+COM-07,Fonda Doña Lupe (Gorditas y Tlacoyos),Gastronomía Tradicional,Metepec,EST-03,480,88.1,38.9,161.4,0.0,Seguro / Óptimo
+COM-08,Mueblería y Cestería de Tule La Laguna,Artesanías y Muebles,Lerma,EST-04,220,66.3,29.1,121.9,0.0,Seguro / Óptimo
+COM-09,Restaurante Rincón Mexiquense,Gastronomía Tradicional,Lerma,EST-04,480,66.3,29.2,123.1,0.0,Seguro / Óptimo
+COM-10,Antojitos Doña Mary (Mercado Municipal Lerma),Gastronomía Tradicional,Lerma,EST-04,480,66.4,29.2,121.5,0.0,Seguro / Óptimo
+COM-11,Bicicletas y Senderismo Humedales Lerma,Ecoturismo y Movilidad,Lerma,EST-04,340,66.4,29.4,122.7,0.0,Seguro / Óptimo
+COM-12,Chorizos Tradicionales Los Portales,Gastronomía y Embutidos,Toluca de Lerdo,EST-02,550,106.3,48.4,192.9,0.0,Seguro / Óptimo
+COM-13,Dulcería Tradicional y Alfeñiques San José,Dulces Tradicionales,Toluca de Lerdo,EST-02,500,106.4,48.1,188.9,0.0,Seguro / Óptimo
+COM-14,Café y Librería El Labrador,Cafetería y Cultura,Toluca de Lerdo,EST-02,450,106.7,48.7,191.0,0.0,Seguro / Óptimo
+COM-15,Cervecería Artesanal Matlatzinca,Gastronomía y Bebidas,Toluca de Lerdo,EST-02,420,106.6,48.1,190.1,0.0,Seguro / Óptimo

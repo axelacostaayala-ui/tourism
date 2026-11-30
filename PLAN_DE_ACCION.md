@@ -78,21 +78,21 @@ Para ejecutar cada fase de manera coordinada y sin cuellos de botella, las respo
 ### 📌 FASE 2: Modelos Predictivos, Chatbot IA y Optimización (Semanas 6 a 10)
 * **Objetivo Académico y de Producto:** Desarrollar los algoritmos matemáticos y de machine learning que gobiernan la rareza inversa, el motor de recomendación, el asistente inteligente y el módulo de comercio local.
 * **Actividades clave:**
-  - [ ] **Machine Learning (UCA Aprendizaje de Máquina):**
-    - Modelo predictivo para calcular el **Índice de Saturación Turística (IST)** en tiempo real/semanal.
+  - [x] **Machine Learning (UCA Aprendizaje de Máquina):**
+    - Modelo predictivo para calcular el **Índice de Saturación Turística (IST)** en tiempo real/semanal (`notebooks/03_machine_learning/01_modelo_predictivo_ist_y_recomendador.py`).
     - Algoritmo de asignación dinámica de **Rareza Inversa** a los Mexamonsters en función del IST predicho.
     - Motor de recomendación de rutas personalizadas según las preferencias del jugador.
-  - [ ] **Módulo de Inteligencia Artificial (Chatbot "El Nahual Guía"):**
-    - Desarrollo del prototipo de chatbot conversacional con NLP para brindar pistas gamificadas en rima sobre la ubicación de Mexamonsters y recomendaciones culturales y gastronómicas.
-  - [ ] **Modelos Estocásticos (UCA Modelos Estocásticos):**
-    - Simulación **Monte Carlo** de la afluencia de jugadores hacia las comunidades receptoras.
-    - Evaluación estocástica del riesgo de sobresaturar fondas y talleres comunitarios pequeños, calculando intervalos de confianza al 95%.
-  - [ ] **Investigación de Operaciones (UCA Investigación de Operaciones):**
-    - Formulación matemática del problema de optimización:
+  - [x] **Módulo de Inteligencia Artificial (Chatbot "El Nahual Guía"):**
+    - Desarrollo del prototipo de chatbot conversacional con NLP para brindar pistas gamificadas en rima sobre la ubicación de Mexamonsters y recomendaciones culturales y gastronómicas (`modelos/chatbot_nahual_nlp.pkl`).
+  - [x] **Modelos Estocásticos (UCA Modelos Estocásticos):**
+    - Simulación **Monte Carlo** de 10,000 iteraciones para modelar la variabilidad en la demanda y adopción de la campaña (`notebooks/04_modelos_estocasticos/01_simulacion_monte_carlo_capacidad_carga.py`).
+    - Evaluación estocástica del riesgo de sobresaturar fondas y talleres comunitarios pequeños, calculando intervalos de confianza al 90% y 95% (`docs/MODELO_ESTOCASTICO_MONTE_CARLO.md`).
+  - [x] **Investigación de Operaciones (UCA Investigación de Operaciones):**
+    - Formulación matemática del problema de optimización (`notebooks/05_optimizacion_io/01_optimizacion_presupuesto_y_flujos.py`):
       - *Función objetivo:* Maximizar la derrama económica comunitaria y el número de canjes de cupones.
-      - *Restricciones:* Presupuesto publicitario de la campaña, capacidad física máxima de los comercios y cotas de equidad territorial entre municipios.
-    - Resolución computacional en Python (`PuLP` o `SciPy`) y análisis de sensibilidad.
-  - [ ] **Módulo de Comercio Local (Sin Hardware):**
+      - *Restricciones:* Presupuesto publicitario de la campaña ($250,000 MXN), capacidad física máxima de los comercios y cotas de equidad territorial entre municipios.
+    - Resolución computacional en Python con solver HiGHS y análisis de sensibilidad/dualidad (`docs/MODELO_INVESTIGACION_OPERACIONES.md`).
+  - [x] **Módulo de Comercio Local (Sin Hardware):**
     - Mecanismo de validación por código OTP de 4 dígitos y QR dinámico de un solo uso.
     - Prototipo de la interfaz web ultraligera (PWA) para el comerciante local.
 * **🏁 HITO 2: ENTREGA 2 (Semana 10)**
@@ -120,7 +120,7 @@ Para ejecutar cada fase de manera coordinada y sin cuellos de botella, las respo
       3. *Familias Jóvenes*: Volumen de gasto familiar y retención.
     - Plan de campaña en 4 fases: Prelanzamiento (S1-S4), Lanzamiento *"El Despertar de los Mexamonsters"* (S5-S6), Sostenimiento con Eventos Leyenda (S7-S20) y Postlanzamiento (S21-S24).
     - Tablero de control (Dashboard) con KPIs: Tasa de conversión, coste de adquisición (CAC), derrama económica en comercios locales y $CO_2$ evitado por viajar en tren.
-  - [ ] **Borrador del Informe Técnico:** Consolidación de los primeros apartados de la rúbrica oficial.
+  - [x] **Borrador del Informe Técnico:** Consolidación de los primeros apartados de la rúbrica oficial.
 * **🏁 HITO 3: ENTREGA 3 (Semana 13)**
   * *Entregables:* Código fuente del MVP de la app en GitHub, Estudio de Mercado y dossier completo de campaña publicitaria, dashboard de KPIs y borrador avanzado del Informe Técnico (80%).
 
@@ -129,9 +129,9 @@ Para ejecutar cada fase de manera coordinada y sin cuellos de botella, las respo
 ### 📌 FASE 4: Consolidación, Informe Técnico y Coloquio (Semanas 14 a 16)
 * **Objetivo Académico y de Producto:** Cierre del informe de 30-40 páginas, auditoría del repositorio y preparación de la defensa oral.
 * **Actividades clave:**
-  - [ ] Ensamble definitivo del Informe Técnico con formato institucional y normas APA 7ma edición.
-  - [ ] Auditoría de reproducibilidad de todos los scripts (`datos/`, `notebooks/`, `modelos/`).
-  - [ ] Diseño de las diapositivas ejecutivas para la presentación final ante el sínodo.
-  - [ ] Ensayo cronometrado de la defensa oral (15 minutos: 5 min Técnico, 5 min Cuantitativo, 5 min Comercial/Impacto).
+  - [x] Ensamble definitivo del Informe Técnico con formato institucional y normas APA 7ma edición (`docs/INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md`).
+  - [x] Auditoría de reproducibilidad de todos los scripts (`datos/`, `notebooks/`, `modelos/`).
+  - [ ] Diseño de las diapositivas ejecutivas para la presentación final ante el sínodo (`docs/PRESENTACION_EJECUTIVA_COLOQUIO.md`).
+  - [ ] Ensayo cronometrado de la defensa oral (15 minutos: 5 min Comercial/Victoria, 5 min Técnico/Axel, 5 min Cuantitativo/Jessica).
 * **🏆 HITO FINAL: COLOQUIO (Semanas 15 - 16)**
   * *Entregables:* Informe Técnico final empastado/PDF, repositorio GitHub impecable con licencia libre y presentación exitosa ante el comité evaluador.

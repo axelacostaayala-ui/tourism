@@ -47,10 +47,10 @@ En México, el turismo masivo se concentra en unos pocos polos saturados provoca
 | :--- | :--- |
 | **1. Herramientas Big Data** | Ingesta masiva de eventos de juego (GPS, escaneo QR, canjes de Mexamonsters) y almacenamiento distribuido (PostgreSQL/PostGIS) junto con microdatos DENUE INEGI y aforos oficiales. |
 | **2. Minería de Datos** | Detección de patrones temporales de afluencia (identificación de horarios valle) y clustering de municipios por potencial turístico desaprovechado. |
-| **3. Machine Learning** | Modelo predictivo del **Índice de Saturación Turística (IST)** que calcula dinámicamente la rareza de los Mexamonsters y motor de recomendación de rutas personalizadas. |
-| **4. Modelos Estocásticos** | Simulación **Monte Carlo** para evaluar el riesgo de saturar la capacidad de carga comunitaria de las fondas y talleres locales por el éxito de las bendiciones. |
-| **5. Investigación de Operaciones** | Optimización matemática de la asignación del presupuesto de la campaña publicitaria y distribución óptima de cupones para maximizar la derrama local. |
-| **6. Mercadotecnia Digital** | **Estudios de Mercado y Competencia (UCAs Mercadotecnia Digital)**:<br>• **Estudio Interno y de Oferta (Actividad 3):** [ESTUDIO_DE_MERCADO_MEXAMONSTERS.md](docs/ESTUDIO_DE_MERCADO_MEXAMONSTERS.md) (Territorio, Periodo, Matriz Schwartz 2×2, Expansión, Buyer Personas y Quality Gates).<br>• **Estudio de Mercado Externo PESTEL (Actividad 3):** [ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md](docs/ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md) (Factores Políticos, Económicos, Sociales, Tecnológicos, Ecológicos y Legales).<br>• **Benchmarking de Competencia (Actividad 5):** [BENCHMARKING_MERCADO_COMPETENCIA.md](docs/BENCHMARKING_MERCADO_COMPETENCIA.md) (Competidores directos, indirectos y sustitutos, matriz paramétrica y factores diferenciales radicales). |
+| **3. Machine Learning** | Modelo predictivo del **Índice de Saturación Turística (IST)** que calcula dinámicamente la rareza de los Mexamonsters y motor de recomendación de rutas personalizadas ([docs/MODELO_APRENDIZAJE_MAQUINA.md](docs/MODELO_APRENDIZAJE_MAQUINA.md)). |
+| **4. Modelos Estocásticos** | Simulación **Monte Carlo (10,000 corridas)** e intervalos de confianza 95% para evaluar el riesgo de saturar la capacidad de carga de fondas y talleres locales ([docs/MODELO_ESTOCASTICO_MONTE_CARLO.md](docs/MODELO_ESTOCASTICO_MONTE_CARLO.md)). |
+| **5. Investigación de Operaciones** | Optimización matemática (PuLP/HiGHS) de la asignación del presupuesto ($250,000 MXN) y distribución óptima de cupones para maximizar la derrama local ([docs/MODELO_INVESTIGACION_OPERACIONES.md](docs/MODELO_INVESTIGACION_OPERACIONES.md)). |
+| **6. Mercadotecnia Digital** | **Estudios de Mercado y Competencia (UCAs Mercadotecnia Digital)**:<br>• **Estudio Interno y de Oferta (Actividad 3):** [ESTUDIO_DE_MERCADO_MEXAMONSTERS.md](docs/ESTUDIO_DE_MERCADO_MEXAMONSTERS.md).<br>• **Estudio de Mercado Externo PESTEL (Actividad 4):** [ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md](docs/ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md).<br>• **Benchmarking de Competencia (Actividad 5):** [BENCHMARKING_MERCADO_COMPETENCIA.md](docs/BENCHMARKING_MERCADO_COMPETENCIA.md).<br>• **Informe Técnico Integrador Oficial (30-40 pp):** [INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md](docs/INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md). |
 
 ---
 
@@ -62,10 +62,13 @@ Tourism/
 ├── PLAN_DE_ACCION.md              # Cronograma de 16 semanas, backlog y 3 entregas
 ├── problema prototípico 5to...pdf # Documento oficial de la Universidad
 ├── docs/                          # Documentación conceptual, técnica y de mercado
+│   ├── INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md # Informe Técnico Oficial (23 secciones)
+│   ├── MODELO_ESTOCASTICO_MONTE_CARLO.md    # Simulación Monte Carlo e Incidente Crítico
 │   ├── BENCHMARKING_MERCADO_COMPETENCIA.md  # Benchmarking de Competidores (Actividad 5)
-│   ├── ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md # Estudio PESTEL externo completo (Actividad 3)
+│   ├── ESTUDIO_DE_MERCADO_EXTERNO_PESTEL.md # Estudio PESTEL externo completo (Actividad 4)
 │   ├── ESTUDIO_DE_MERCADO_MEXAMONSTERS.md   # Estudio de Mercado interno y de oferta (Actividad 3)
 │   ├── MODELO_INVESTIGACION_OPERACIONES.md  # Formulación y optimización matemática (IO)
+│   ├── MODELO_APRENDIZAJE_MAQUINA.md        # Modelos predictivos de IST y Recomendador
 │   ├── PIVOT_APP_GAMIFICADA.md    # Especificación completa del MVP y backlog
 │   ├── ASIGNACION_ROLES_Y_ACTIVIDADES.md  # Asignación de roles y entregables (3 integrantes)
 │   ├── BASE_DE_DATOS_TEMPORADAS_TURISMO.md # Documentación técnica base CETM 2024 SQLite

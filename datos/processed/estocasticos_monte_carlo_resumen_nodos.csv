@@ -1,0 +1,5 @@
+id_estacion,municipio_nodo,mexamonster,capacidad_sostenible,media_esperada,desv_estandar,ic_90_inf,ic_90_sup,ic_95_inf,ic_95_sup,var_95,cvar_95,prob_saturacion_pct
+EST-01,Zinacantepec,Xinán (Legendario),1650,1318.3,319.3,850.2,1901.1,791.2,2042.2,1901.1,2073.5,15.29
+EST-02,Toluca Centro,Mosco (Raro),2400,1921.6,423.1,1299.4,2679.9,1212.5,2844.1,2679.9,2900.6,13.43
+EST-03,Metepec,Barrotépetl (Épico),1950,1587.0,366.5,1053.1,2244.3,980.5,2404.2,2244.3,2448.1,15.99
+EST-04,Lerma,Acatl-Tule (Épico),1500,1196.6,291.2,770.5,1726.0,720.4,1838.2,1726.0,1878.5,14.89
