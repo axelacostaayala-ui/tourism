@@ -264,6 +264,13 @@ A partir de la clusterización K-Means ($K=3, \text{Silhouette}=0.68$) sobre tel
 2. **Valeria Silva ("La Viajera Consciente y Mochilera Cultural", 29 años - 22.8% de la muestra):** Diseñadora freelance y ecoturista. Motivada por el comercio justo, la cosmovisión otomí/matlatzinca y la reducción de huella de carbono (-7.4 kg $CO_2$). Realiza un gasto individual alto (\$485.60 MXN) en Metepec (Familia Soteno) y Lerma (Cestería La Laguna). Canal prioritario: Instagram Reels y Google Maps.
 3. **Familia Morales — Carlos y Mariana ("Los Exploradores Familiares del Domingo", 38 y 36 años - 45.1% de la muestra):** Padres de 2 hijos (Mateo y Sofía). Buscan esparcimiento educativo, seguro y económico accesible en tren. Registran la mayor tasa de redención (31.5%) y un ticket agregado de \$920 MXN en barbacoa y pan tradicional. Canal prioritario: Tótems interactivos en andenes con QR/OTP y Facebook Ads.
 
+### 12.4. Branding, Arquitectura de Marca y Sistema Visual ("Neo-Códice & Ciencia de Datos")
+Siguiendo los estándares del Bloque 4 de Visualización de Datos (URC), se implementó el Brand Book oficial de la marca:
+* **Identificador Institucional:** Imagotipo que fusiona una criatura mitológica prehispánica (serpiente emplumada / Quetzalcóatl tecnológica con nodos de energía de red de datos) integrada con un geopin territorial y logotipo en tipografía modular.
+* **Paleta Tríadica Tecnológica (Contraste y Modo Oscuro):** Obsidiana Profunda (`#0B0D17`), Cian Eléctrico / Turquesa Jade (`#00F0FF` / `#00A896` para telemetría y tren), Magenta Vibrante / Naranja Fuego (`#FF007A` / `#FF6B35` para CTAs y canje OTP), Verde Lima Neón (`#B8FF00` para impacto ambiental de $CO_2$) y Morado Místico (`#7209B7` para rarezas legendarias).
+* **Sistema Tipográfico Dual:** *Montserrat Bold* / *Bebas Neue* para display y titulares de alto impacto en MUPIS y andenes; *Inter Regular / Medium* para interfaces móviles, distancias y códigos OTP de 4 dígitos.
+* **Storytelling Biocultural:** Grecas modulares vectoriales ("Pixel-Códice"), badges tipo HUD de videojuegos vinculados al IST y termómetro visual de $CO_2$ evitado.
+
 > El desglose completo de la estrategia creativa, copywriting, piezas publicitarias, media plan y matriz de trazabilidad se documenta en el [Dossier Ejecutivo de Campaña Publicitaria Inteligente](docs/DOSSIER_CAMPANA_PUBLICITARIA_INTEGRAL.md).
 
 ---

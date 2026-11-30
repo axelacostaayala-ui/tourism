@@ -92,32 +92,49 @@ El tono se calibra dinámicamente según el canal y el Buyer Persona detectado p
 * **Con Valeria (Viajera Consciente / Instagram & Google Maps):** Evocador, reflexivo, estético, respetuoso del conocimiento indígena y enfocado en la trazabilidad social y ambiental (*slow travel*, *comercio justo*, *kilómetro cero*, *patrimonio vivo*).
 * **Con Familia Morales (Padres de Familia / Facebook & Andenes):** Cálido, confiable, accesible, transparente y enfatizando el ahorro, la seguridad y la convivencia intergeneracional (*diversión sana*, *ahorro familiar comprobado*, *aventura sin tráfico*).
 
-### 2.5 Sistema Visual de Marca
+### 2.5 Sistema Visual de Marca y Manual de Identidad (Brand Book)
+
+Con base en los lineamientos institucionales de diseño y visualización de datos (Bloque 4 URC: jerarquía visual, percepción y contraste, paleta limitada, estandarización cromática y retícula de protección), se adopta la dirección de arte **"Neo-Códice & Ciencia de Datos"** (Paleta Tríadica Tecnológica):
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                      SISTEMA CROMÁTICO Y BIOCULTURAL MEXAMONSTERS                      │
+│             SISTEMA CROMÁTICO TRÍADICO TECNOLÓGICO "NEO-CÓDICE & DATA SCIENCE"         │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 
- [DORADO XINÁN]       #FFD700 ──► Rango: Legendario | Volcán Xinantécatl y Nieve (Zinacantepec)
- [BARRO METEPEC]      #D9531E ──► Rango: Épico      | Fuego, Terracota y Sol (Árbol de la Vida)
- [TULE LAGUNERO]      #1E824C ──► Rango: Épico      | Agua Lacustre, Humedales Ramsar (Lerma)
- [MAGENTA COSMO]      #C2185B ──► Rango: Raro       | Luz Cenital, Vitral y Botánica (Toluca)
- [NEGRO OBSIDIANA]    #1A1A1A ──► Tipografía y Contraste | Fondo de Cartas y Elegancia
- [BLANCO HUMO]        #F8F9FA ──► Fondos de Lectura | Legibilidad Móvil y Alto Contraste
+ [OBSIDIANA PROFUNDA]  #0B0D17 ──► Fondo UI Modo Oscuro | RGB: (11, 13, 23)   | CMYK: (88, 76, 48, 55)
+ [CIAN / TURQUESA]     #00F0FF ──► Telemetría & Tren    | RGB: (0, 240, 255)  | Pantone 3272 C (Tech)
+ [MAGENTA VIBRANTE]    #FF007A ──► Conversión / CTA OTP | RGB: (255, 0, 122)  | Pantone 1655 C (Acción)
+ [VERDE LIMA NEÓN]     #B8FF00 ──► Eco-Métricas CO2     | RGB: (184, 255, 0)  | Sostenibilidad Verde
+ [MORADO MÍSTICO]      #7209B7 ──► Rareza Legendaria    | RGB: (114, 9, 183)  | Pantone 2592 C (Loot)
+ [GRIS NUBE NEUTRO]    #F4F6F8 ──► Superficies de Tarjeta| RGB: (244, 246, 248)| Alto Contraste Limpio
 ```
 
-* **Paleta Cromática Justificada:**
-  - **Dorado Xinán (`#FFD700`):** Simboliza el valor máximo del catálogo de rareza inversa. Asociado a la cumbre volcánica, la exclusividad y la recompensa más alta (500 pts y 25% de descuento en Ecoturismo Raíces del Xinantécatl, COM-03).
-  - **Barro Metepec (`#D9531E`):** Representa el fuego de los hornos tradicionales de alfarería del Barrio de Santiaguito (Metepec) y el color terroso del Árbol de la Vida de la Familia Soteno (COM-04).
-  - **Tule Lagunero (`#1E824C`):** Evoca la vegetación hidrófila de las Ciénegas de Lerma (Sitio Ramsar) y la fibra vegetal con la que tejen artesanías en San Pedro Tultepec (COM-08).
-  - **Magenta Cosmo (`#C2185B`):** Extraído de los paneles de vidrio del Cosmovitral de Toluca diseñado por Leopoldo Flores; aporta modernidad, dinamismo urbano y creatividad.
-* **Tipografía Oficial:**
-  - **Tipografía Primaria (Display / Títulos):** *Montserrat Black* y *Montserrat Bold* (fuente geométrica de gran impacto visual y legibilidad en señalética exterior de andenes y pantallas AMOLED).
-  - **Tipografía Secundaria (Cuerpo y UI):** *Inter* o *Roboto* (neutral, optimizada para interfaces de usuario móviles ligeras con alta legibilidad en tamaños pequeños de 11pt a 13pt).
-* **Elementos Gráficos Diferenciadores:**
-  - **Marcos de Cartas Vivas 2D:** Bordes vectoriales inspirados en grecas matlatzincas y otomíes que cambian de color según la rareza activa asignada por el modelo Gradient Boosting de Machine Learning.
-  - **Emblemas de Bendición OTP:** Sellos circulares tipo medalla prehispánica que enmarcan el código dinámico de 4 dígitos para canje en mostrador.
+#### A) Arquitectura de Marca e Imagotipo Oficial
+* **Tipo de Identificador:** **Imagotipo Principal (Isotipo + Logotipo Modular)**.
+  - *Símbolo (Isotipo):* Glifo geométrico estilizado que fusiona una criatura mitológica prehispánica (serpiente emplumada / Quetzalcóatl tecnológica con nodos de energía de red de datos) integrada con un geopin de localización territorial.
+  - *Logotipo:* Tipografía *Montserrat Bold* tratada en caja alta ("MEXAMONSTERS"), con interletrado (*kerning*) abierto para garantizar legibilidad a distancia.
+* **Área de Seguridad y Retícula de Protección:** Margen perimetral proporcional ($X$) equivalente a la altura de la letra "M" capital de la marca. Ningún elemento tipográfico, gráfico o borde de anuncio puede penetrar esta zona de respeto.
+* **Tamaño Mínimo de Reproducción:**
+  - *Digital (Pantallas / Favicons):* 32 × 32 px en displays móviles; 120 px de ancho para cabeceras web.
+  - *Impreso (Mupis / Sellos de Talleres):* 20 mm de ancho para etiquetas de empaque y sellos artesanales; 350 mm para tótems de andén.
+* **Versiones de Contraste y Adaptabilidad:**
+  - *Versión Principal Tríadica (Full Color):* Para pantallas AMOLED, banners digitales, interfaz de la app en modo oscuro y tótems retroiluminados.
+  - *Versión Positivo / Negativo Monocromática:* Tinta negra absoluta (`#000000`) o blanco puro (`#FFFFFF`) para sellos manuales en papel kraft, papelería de convenios con artesanos y grabado láser en madera o barro.
+* **Usos Prohibidos:** Se prohíbe terminantemente alterar las proporciones axiales del imagotipo, invertir el orden cromático, agregar sombras degradadas difusas no paramétricas o colocar el logo sobre fondos fotográficos sin máscara de contraste.
+
+#### B) Sistema Tipográfico Dual Estandarizado
+* **Tipografía Primaria (Display, Títulos y Titulares de Alto Impacto):**
+  - *Bebas Neue* y *Montserrat Bold* / *Space Grotesk*.  
+  - *Justificación Visual:* Fuentes de corte condensado y geométrico que aportan fuerza, modernidad y máxima legibilidad en titulares de MUPIS, miniaturas de TikTok y llamados a la acción (CTAs) de conversión rápida.
+* **Tipografía Secundaria (Cuerpo de Texto, Microcopys y Tableros UI):**
+  - *Inter Regular / Medium* y *Roboto*.  
+  - *Justificación Visual:* Tipografía neutral de alta precisión numérica, diseñada específicamente para renderizado nítido en pantallas móviles de baja y media resolución, garantizando que coordenadas geográficas, distancias peatonales y códigos OTP de 4 dígitos se lean sin ambigüedad.
+
+#### C) Elementos Visuales Diferenciadores y Storytelling
+1. **Grecas Modulares ("Pixel-Códice"):** Patrones geométricos vectoriales inspirados en glifos otomíes y matlatzincas que funcionan como bordes dinámicos de las Cartas Vivas 2D, marcos de realidad aumentada (AR) y encuadres de códigos QR.
+2. **Badges de Estado Dinámico (HUD Data-Driven):** Etiquetas de estado inspiradas en interfaces de videojuegos que traducen en tiempo real los resultados de Machine Learning (`IST < 0.35 • Rareza Legendaria • Bonus ×3.0 XP`).
+3. **Termómetro de Impacto Verde:** Indicador visual minimalista presente en boletos digitales y pantallas que grafica dinámicamente los kilogramos de $CO_2$ evitados por viajar en tren frente al automóvil particular (meta de 7.4 kg/viaje).
+4. **Evolución UX/UI (Wireframe vs. Diseño Final):** Transición desde los bocetos estructurales en escala de grises de la Entrega 1 hacia interfaces finales en modo oscuro con visualizaciones limpias de máximo 3 a 4 tonos, evitando la sobrecarga cognitiva y optimizando la batería del smartphone durante la caminata en campo.
 
 ---
 
