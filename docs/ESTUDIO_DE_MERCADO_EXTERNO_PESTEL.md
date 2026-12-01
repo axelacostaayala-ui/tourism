@@ -4,9 +4,9 @@
 > **Actividad 4:** EVIDENCIA DE APRENDIZAJE — ESTUDIO DE MERCADO EXTERNO MEDIANTE EL MODELO PESTEL  
 > **Proyecto Integrador del Problema Prototípico:** Mexamonsters (*Turismo Sostenible, Exploración Gamificada y Redistribución Territorial de Flujos*)  
 > **Integrantes del Equipo:**  
-> • **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)  
-> • **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
-> • **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)  
+> • **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)  
+> • **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)  
+> • **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)  
 > **Datos Institucionales:**  
 > • **Asignatura:** Mercadotecnia Digital  
 > • **Docente:** Rafael Mena  

@@ -10,9 +10,9 @@
 
 ### DATOS DEL EQUIPO Y PROYECTO
 * **Integrantes del Equipo (Orden Oficial):**  
-  1. **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)  
-  2. **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
-  3. **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)  
+  1. **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)  
+  2. **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)  
+  3. **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)  
 * **Nombre Oficial del Proyecto:** *Mexamonsters (Turismo Sostenible, Exploración Gamificada y Redistribución Territorial de Flujos)*  
 * **Documentos Complementarios de Referencia:**  
   * [Estudio de Mercado Interno (Mexamonsters)](ESTUDIO_DE_MERCADO_MEXAMONSTERS.md)  

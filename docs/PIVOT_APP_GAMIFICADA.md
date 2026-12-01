@@ -2,7 +2,7 @@
 
 > **Especificación de Producto, Arquitectura Técnica y Mecánicas del MVP**  
 > *Proyecto Prototípico de 5to Semestre — Licenciatura en Ciencias de Datos para Negocios (Universidad Rosario Castellanos)*  
-> * **Equipo de Alumnos:** Hernández Monroy Diana Victoria (Miembro 1) · Acosta Ayala Kevin Axel (Miembro 2) · Carrasco Sánchez Jessica Daniela (Miembro 3)  
+> * **Equipo de Alumnos:** Carrasco Sánchez Jessica Daniela (Miembro 1) · Hernández Monroy Diana Victoria (Miembro 2) · Acosta Ayala Kevin Axel (Miembro 3)  
 > * **Docente Asesor:** Rafael Mena  
 > * **Grupo:** 501  
 > * **Fecha de actualización:** Noviembre de 2026

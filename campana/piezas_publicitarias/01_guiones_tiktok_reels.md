@@ -2,7 +2,7 @@
 ## Campaña de Lanzamiento: "Mexamonsters"
 **Licenciatura en Ciencias de Datos para Negocios — 5to Semestre (Universidad Rosario Castellanos)**  
 **Área:** Mercadotecnia Digital y Creación de Contenido  
-**Responsable:** Integrante 3 (Product & Marketing Lead)
+**Responsable:** Miembro 1 — Carrasco Sánchez Jessica Daniela (Product & Marketing Lead)
 
 ---
 

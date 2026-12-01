@@ -3,9 +3,9 @@
 **Plan de Acción, Backlog de Producto y Roadmap de Desarrollo**  
 *Proyecto Prototípico de 5to Semestre — Licenciatura en Ciencias de Datos para Negocios (Universidad Rosario Castellanos)*  
 * **Equipo de Alumnos:**
-  * **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)
-  * **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)
-  * **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)
+  * **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)
+  * **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)
+  * **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)
 * **Docente Asesor:** Rafael Mena
 * **Grupo:** 501  
 * **Evidencia Integradora:** Campaña publicitaria inteligente, Estudio de Mercado y sistema de analítica de datos para la redistribución sustentable de los flujos turísticos.
@@ -42,9 +42,9 @@ La aplicación y su campaña publicitaria están completamente soportadas por la
 ## 👥 3. Organización y Asignación para 3 Integrantes
 
 Para ejecutar cada fase de manera coordinada y sin cuellos de botella, las responsabilidades se dividen en 3 roles especializados:
-* **Miembro 1 — Hernández Monroy Diana Victoria (Product & Marketing Lead):** Wireframes UX/UI de la app, Cartas Vivas 2D, lore de Mexamonsters, módulo de comercios locales, Estudios de Mercado (Interno y PESTEL), Buyer Personas, campaña publicitaria y maquetación del Informe Técnico.
-* **Miembro 2 — Acosta Ayala Kevin Axel (Data Engineering & ML Lead):** Big Data, pipelines ETL, modelos predictivos de afluencia, base de datos offline-first y Chatbot IA ("El Nahual Guía").
-* **Miembro 3 — Carrasco Sánchez Jessica Daniela (Operations Research & Quants):** Minería de datos, simulación Monte Carlo de capacidad de carga, optimización matemática (IO en Python/PuLP) y métricas de impacto ecológico ($CO_2$).
+* **Miembro 1 — Carrasco Sánchez Jessica Daniela (Product & Marketing Lead):** Wireframes UX/UI de la app, Cartas Vivas 2D, lore de Mexamonsters, módulo de comercios locales, Estudios de Mercado (Interno y PESTEL), Buyer Personas, campaña publicitaria y maquetación del Informe Técnico.
+* **Miembro 2 — Hernández Monroy Diana Victoria (Data Engineering & ML Lead):** Big Data, pipelines ETL, modelos predictivos de afluencia, base de datos offline-first y Chatbot IA ("El Nahual Guía").
+* **Miembro 3 — Acosta Ayala Kevin Axel (Operations Research & Quants):** Minería de datos, simulación Monte Carlo de capacidad de carga, optimización matemática (IO en Python/PuLP) y métricas de impacto ecológico ($CO_2$).
 
 > Consulta la matriz completa de tareas por semana y entregables individuales en [docs/ASIGNACION_ROLES_Y_ACTIVIDADES.md](docs/ASIGNACION_ROLES_Y_ACTIVIDADES.md).
 
@@ -132,6 +132,6 @@ Para ejecutar cada fase de manera coordinada y sin cuellos de botella, las respo
   - [x] Ensamble definitivo del Informe Técnico con formato institucional y normas APA 7ma edición (`docs/INFORME_TECNICO_INTEGRADOR_MEXAMONSTERS.md`).
   - [x] Auditoría de reproducibilidad de todos los scripts (`datos/`, `notebooks/`, `modelos/`).
   - [ ] Diseño de las diapositivas ejecutivas para la presentación final ante el sínodo (`docs/PRESENTACION_EJECUTIVA_COLOQUIO.md`).
-  - [ ] Ensayo cronometrado de la defensa oral (15 minutos: 5 min Comercial/Victoria, 5 min Técnico/Axel, 5 min Cuantitativo/Jessica).
+  - [ ] Ensayo cronometrado de la defensa oral (15 minutos: 5 min Comercial/Jessica, 5 min Técnico/Victoria, 5 min Cuantitativo/Axel).
 * **🏆 HITO FINAL: COLOQUIO (Semanas 15 - 16)**
   * *Entregables:* Informe Técnico final empastado/PDF, repositorio GitHub impecable con licencia libre y presentación exitosa ante el comité evaluador.

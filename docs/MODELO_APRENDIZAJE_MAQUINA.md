@@ -4,7 +4,7 @@
 > *Licenciatura en Ciencias de Datos para Negocios — Universidad Rosario Castellanos*  
 > * **UCA:** Aprendizaje de Máquina (Machine Learning)  
 > * **Incidente Crítico:** *"Turismo inteligente sustentable en México"*  
-> * **Rol Responsable:** Miembro 2 — Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
+> * **Rol Responsable:** Miembro 2 — Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)  
 > * **Scripts Ejecutables:**  
 >   * [`notebooks/03_machine_learning/01_modelo_predictivo_ist_y_recomendador.py`](../notebooks/03_machine_learning/01_modelo_predictivo_ist_y_recomendador.py)  
 >   * [`notebooks/03_machine_learning/02_chatbot_nahual_guia_nlp.py`](../notebooks/03_machine_learning/02_chatbot_nahual_guia_nlp.py)  

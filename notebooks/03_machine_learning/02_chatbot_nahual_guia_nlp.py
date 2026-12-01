@@ -5,7 +5,7 @@ Chatbot Conversacional 'El Nahual Guía'.
 Proyecto Prototípico - 5to Semestre: Ciencias de Datos para Negocios
 Universidad Rosario Castellanos
 UCA: Aprendizaje de Máquina (Aplicaciones NLP y Sistemas Inteligentes)
-Rol: Integrante 1 — Data Engineering & ML Lead (monenri9-svg)
+Rol: Miembro 2 — Hernández Monroy Diana Victoria (Data Engineering & ML Lead / monenri9-svg)
 
 Este script implementa:
 1. Vectorizador híbrido TF-IDF de N-gramas de palabras (1-2) y caracteres (3-5) +

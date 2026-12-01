@@ -2,7 +2,7 @@
 ## Canal Físico Prioritario: CAN-03 ($80,000 MXN Asignados en I.O.)
 **Licenciatura en Ciencias de Datos para Negocios — 5to Semestre (Universidad Rosario Castellanos)**  
 **Área:** Mercadotecnia de Proximidad y Comunicación Visual  
-**Responsable:** Integrante 3 (Product & Marketing Lead)
+**Responsable:** Miembro 1 — Carrasco Sánchez Jessica Daniela (Product & Marketing Lead)
 
 ---
 

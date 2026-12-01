@@ -5,9 +5,9 @@
 * **Asignatura / UCA:** Modelos Estocásticos para la Toma de Decisiones (Ponderación en Rúbrica Oficial: 10%)  
 * **Incidente Crítico:** *"Incertidumbre en la demanda turística: ¿Qué pasaría si la campaña funciona mejor o peor de lo esperado?"*  
 * **Equipo de Alumnos:**  
-  1. **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)  
-  2. **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & Machine Learning Lead*)  
-  3. **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)  
+  1. **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)  
+  2. **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & Machine Learning Lead*)  
+  3. **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)  
 * **Docente Asesor:** Rafael Mena Fernández  
 * **Proyecto Integrador:** *Mexamonsters: Turismo Sostenible y Exploración Gamificada*  
 * **Corredor Piloto:** Tren Interurbano "El Insurgente" (Edomex - CDMX: Zinacantepec, Toluca Centro, Metepec, Lerma)

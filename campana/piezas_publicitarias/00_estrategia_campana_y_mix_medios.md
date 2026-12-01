@@ -2,7 +2,7 @@
 ## Proyecto: Mexamonsters (Turismo Sostenible y Gamificación)
 **Licenciatura en Ciencias de Datos para Negocios — 5to Semestre (Universidad Rosario Castellanos)**  
 **UCA:** Mercadotecnia Digital e Investigación de Operaciones  
-**Responsable:** Integrante 3 (Product & Growth / Marketing Lead)
+**Responsable:** Miembro 1 — Carrasco Sánchez Jessica Daniela (Product & Growth / Marketing Lead)
 
 ---
 

@@ -6,9 +6,9 @@
 > **Unidad Curricular de Aprendizaje (UCA):** Mercadotecnia Digital  
 > **Docente Asesor:** Mtro. Rafael Mena  
 > **Equipo de Trabajo (Equipo 4 — Grupo 501):**  
-> 1. **Hernández Monroy Diana Victoria** (*Product & Growth / Marketing Lead*)  
-> 2. **Acosta Ayala Kevin Axel** (*Data Engineering & ML Lead*)  
-> 3. **Carrasco Sánchez Jessica Daniela** (*Operations Research & Quants Lead*)  
+> 1. **Carrasco Sánchez Jessica Daniela** (*Product & Growth / Marketing Lead*)  
+> 2. **Hernández Monroy Diana Victoria** (*Data Engineering & ML Lead*)  
+> 3. **Acosta Ayala Kevin Axel** (*Operations Research & Quants Lead*)  
 > **Fecha de Investigación y Entrega:** 25 de Noviembre de 2026  
 
 ---

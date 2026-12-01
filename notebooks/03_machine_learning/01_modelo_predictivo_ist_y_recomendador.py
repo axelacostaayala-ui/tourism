@@ -5,7 +5,7 @@ Turística (IST), Asignación de Rareza Inversa y Motor de Recomendación de Rut
 Proyecto Prototípico - 5to Semestre: Ciencias de Datos para Negocios
 Universidad Rosario Castellanos
 UCA: Aprendizaje de Máquina (Machine Learning)
-Rol: Integrante 1 — Data Engineering & ML Lead (monenri9-svg)
+Rol: Miembro 2 — Hernández Monroy Diana Victoria (Data Engineering & ML Lead / monenri9-svg)
 
 Este script ejecuta:
 1. Construcción del dataset supervisado espaciotemporal anclado en la estacionalidad

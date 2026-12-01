@@ -5,7 +5,7 @@ Redistribución de Flujos Turísticos y Asignación de Cupones en Comercios Loca
 Proyecto Prototípico - 5to Semestre: Ciencias de Datos para Negocios
 Universidad Rosario Castellanos
 UCA: Investigación de Operaciones
-Autoría: Integrante 2 — Operations Research & Quants (monenri9-svg)
+Desarrollo técnico: Miembro 2 — Hernández Monroy Diana Victoria (monenri9-svg) | Rol UCA: Miembro 3 — Acosta Ayala Kevin Axel (Operations Research & Quants Lead)
 
 Este script formula y resuelve un modelo de Programación Lineal / Entera Mixta (LP/MILP)
 utilizando el solver de alto rendimiento HiGHS (vía scipy.optimize.linprog) para:

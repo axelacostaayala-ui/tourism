@@ -6,9 +6,9 @@
 * **Unidad Curricular de Aprendizaje (UCA):** Mercadotecnia Digital (Articulación Transversal 360°)  
 * **Docente Asesor:** Mtro. Rafael Mena Fernández  
 * **Equipo de Trabajo (Equipo 4):**
-  1. **Hernández Monroy Diana Victoria** (*Product & Growth / Marketing Lead*)
-  2. **Acosta Ayala Kevin Axel** (*Data Engineering & Machine Learning Lead*)
-  3. **Carrasco Sánchez Jessica Daniela** (*Operations Research & Quants Lead*)
+  1. **Carrasco Sánchez Jessica Daniela** (*Product & Growth / Marketing Lead*)
+  2. **Hernández Monroy Diana Victoria** (*Data Engineering & Machine Learning Lead*)
+  3. **Acosta Ayala Kevin Axel** (*Operations Research & Quants Lead*)
 * **Corredor Turístico Demostrativo:** Tren Interurbano "El Insurgente" (Zinacantepec, Toluca Centro, Metepec, Lerma)
 
 ---
@@ -432,17 +432,17 @@ El sínodo evaluador exige una presentación cronometrada de 15 minutos exactos,
 │                        ESTRUCTURA DE DEFENSA EN COLOQUIO (15 MIN)                      │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 
- [MINUTOS 00:00 - 05:00] ──► BLOQUE ESTRATÉGICO Y DE MERCADO (Diana Victoria Hernández)
+ [MINUTOS 00:00 - 05:00] ──► BLOQUE ESTRATÉGICO Y DE MERCADO (Jessica Daniela Carrasco)
                              Diapositiva 1: Portada, Problema de Overtourism vs Abandono Local.
                              Diapositiva 2: Concepto Mexamonsters, UVP y Buyer Personas (K-Means).
                              Diapositiva 3: Campaña Omnicanal, Creatividades y Cupones OTP.
 
- [MINUTOS 05:00 - 10:00] ──► BLOQUE DE INGENIERÍA Y MACHINE LEARNING (Kevin Axel Acosta)
+ [MINUTOS 05:00 - 10:00] ──► BLOQUE DE INGENIERÍA Y MACHINE LEARNING (Diana Victoria Hernández)
                              Diapositiva 4: Arquitectura Big Data Medallion y Modo Offline SQLite.
                              Diapositiva 5: Gradient Boosting (R²=0.9899) y Algoritmo de Rareza Inversa.
                              Diapositiva 6: Chatbot NLP "El Nahual Guía" y Motor de Recomendación.
 
- [MINUTOS 10:00 - 15:00] ──► BLOQUE CUANTITATIVO Y SOSTENIBILIDAD (Jessica Daniela Carrasco)
+ [MINUTOS 10:00 - 15:00] ──► BLOQUE CUANTITATIVO Y SOSTENIBILIDAD (Kevin Axel Acosta)
                              Diapositiva 7: Simulación Monte Carlo (10,000 corridas) y Gestión de Riesgo.
                              Diapositiva 8: Optimización Matemática de Presupuesto (HiGHS) y Precios Sombra.
                              Diapositiva 9: Impacto Económico ($4.24M MXN) y Ecológico (117t CO2 evitadas).
@@ -452,15 +452,15 @@ El sínodo evaluador exige una presentación cronometrada de 15 minutos exactos,
 
 ### 6.3 Discurso Clave de Defensa Interdisciplinaria
 
-#### Apertura (Victoria — 00:00 a 05:00):
+#### Apertura (Jessica — 00:00 a 05:00):
 > *"Buenos días, miembros del sínodo evaluador y profesor Rafael Mena. En México, el turismo padece una contradicción histórica: mientras destinos consolidados colapsan por saturación y generan daño ambiental, municipios aledaños de incalculable riqueza biocultural permanecen invisibles. Presentamos **Mexamonsters**, una plataforma de exploración gamificada y una campaña publicitaria inteligente diseñada para el Corredor del Tren 'El Insurgente'. 
 > A través de técnicas de agrupamiento K-Means sobre microdatos de telemetría, identificamos científicamente que no existe un turista promedio: segmentamos a Rodrigo, el joven gamer que busca exclusividad; a Valeria, la viajera consciente que busca comercio justo; y a la Familia Morales, que busca esparcimiento seguro y accesible. Para ellos diseñamos una campaña basada en un principio radical: la **Rareza Inversa**, donde los destinos menos visitados albergan a las criaturas más valiosas y otorgan 'Bendiciones Económicas' de hasta 25% en 15 fondas y talleres locales. Pero detrás de esta experiencia visual, opera un robusto sistema de ciencia de datos que explicarán mis compañeros."*
 
-#### Núcleo Técnico (Axel — 05:00 a 10:00):
-> *"Gracias, Victoria. Para hacer posible este ecosistema en un territorio con conectividad celular intermitente, implementamos en la UCA de Almacenamiento de Grandes Volúmenes una arquitectura híbrida offline-first. Los eventos de juego se persisten en una base local SQLite en el teléfono del usuario y se transmiten al servidor central mediante sincronización por bloques sellados con hashes criptográficos SHA-256, blindando al sistema contra falsificaciones de ubicación.
+#### Núcleo Técnico (Victoria — 05:00 a 10:00):
+> *"Gracias, Jessica. Para hacer posible este ecosistema en un territorio con conectividad celular intermitente, implementamos en la UCA de Almacenamiento de Grandes Volúmenes una arquitectura híbrida offline-first. Los eventos de juego se persisten en una base local SQLite en el teléfono del usuario y se transmiten al servidor central mediante sincronización por bloques sellados con hashes criptográficos SHA-256, blindando al sistema contra falsificaciones de ubicación.
 > En la UCA de Aprendizaje de Máquina, entrenamos y comparamos cuatro modelos para predecir el Índice de Saturación Turística (IST). Nuestro modelo ganador, un Gradient Boosting Regressor con un $R^2$ de 0.9899 en prueba y un error porcentual de solo 5.63%, modula semanalmente la tasa de aparición de los Mexamonsters: a menor afluencia, mayor rareza. Además, desarrollamos el asistente conversacional con NLP 'El Nahual Guía', con una confianza semántica superior al 91%, guiando a los turistas a través de acertijos en rima sin violar su privacidad."*
 
-#### Cierre Cuantitativo e Impacto (Jessica — 10:00 a 15:00):
+#### Cierre Cuantitativo e Impacto (Axel — 10:00 a 15:00):
 > *"Sin embargo, atraer turistas hacia pueblos tradicionales conlleva un riesgo latente: si la campaña es demasiado exitosa, podría sobrepasar la capacidad física de las fondas y talleres locales. En la UCA de Modelos Estocásticos respondimos al Incidente Crítico ejecutando 10,000 iteraciones de simulación Monte Carlo, cuantificando intervalos de confianza al 95% para la afluencia y estableciendo un Protocolo de Enfriamiento Dinámico que desvía visitantes cuando la probabilidad de saturación supera el 15%.
 > Finalmente, en Investigación de Operaciones formulamos un modelo de programación lineal resuelto con el solver HiGHS, asignando de manera óptima los \$250,000 pesos de presupuesto entre 4 canales y 3 temporadas. Nuestro análisis dual reveló un precio sombra de \$13.71 pesos de derrama comunitaria por cada peso invertido en pauta. ¿El resultado final? En comparación con una campaña tradicional, Mexamonsters incrementa la derrama económica en un 95.7%, alcanzando \$4.24 millones de pesos directamente en manos de las MIPYMES mexiquenses y evitando la emisión de 117 toneladas de $CO_2$ gracias al uso del tren eléctrico. Demostramos así que la Ciencia de Datos puede democratizar el turismo y proteger nuestros ecosistemas. Muchas gracias."*
 

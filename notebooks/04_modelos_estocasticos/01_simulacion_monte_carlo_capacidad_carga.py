@@ -6,9 +6,9 @@ Proyecto Prototípico - 5to Semestre: Ciencias de Datos para Negocios
 Universidad Rosario Castellanos (URC) - Grupo 501
 UCA: Modelos Estocásticos para la Toma de Decisiones (Ponderación Rúbrica: 10%)
 Autores:
-  - Miembro 1: Hernández Monroy Diana Victoria (Product & Marketing Lead)
-  - Miembro 2: Acosta Ayala Kevin Axel (Data Engineering & ML Lead)
-  - Miembro 3: Carrasco Sánchez Jessica Daniela (Operations Research & Quants Lead)
+  - Miembro 1: Carrasco Sánchez Jessica Daniela (Product & Marketing Lead)
+  - Miembro 2: Hernández Monroy Diana Victoria (Data Engineering & ML Lead)
+  - Miembro 3: Acosta Ayala Kevin Axel (Operations Research & Quants Lead)
 Docente Asesor: Rafael Mena Fernández
 
 Objetivos Matemáticos y de Negocio:

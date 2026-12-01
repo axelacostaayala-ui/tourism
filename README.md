@@ -5,9 +5,9 @@
 Proyecto integrador correspondiente al **Problema Prototípico de 5to Semestre** de la Licenciatura en Ciencias de Datos para Negocios de la **Universidad Rosario Castellanos**.
 
 * **Equipo de Alumnos:**
-  * **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)
-  * **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)
-  * **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)
+  * **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)
+  * **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)
+  * **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)
 * **Docente Asesor:** Rafael Mena
 * **Grupo:** 501
 * **Ciclo Académico:** 2026-2

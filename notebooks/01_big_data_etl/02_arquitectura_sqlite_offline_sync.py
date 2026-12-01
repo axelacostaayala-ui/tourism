@@ -5,7 +5,7 @@ y Sincronización Criptográfica con Enlaces Profundos (Deeplinking Google Maps)
 Proyecto Prototípico - 5to Semestre: Ciencias de Datos para Negocios
 Universidad Rosario Castellanos
 UCA: Herramientas para el Almacenamiento de Grandes Volúmenes de Datos
-Rol: Integrante 1 — Data Engineering & ML Lead (monenri9-svg)
+Rol: Miembro 2 — Hernández Monroy Diana Victoria (Data Engineering & ML Lead / monenri9-svg)
 
 Este script implementa:
 1. Construcción del paquete local Offline-First en SQLite (mexamonsters_offline_cache.db)

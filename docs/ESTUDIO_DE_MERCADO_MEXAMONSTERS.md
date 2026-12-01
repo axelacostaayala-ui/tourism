@@ -4,9 +4,9 @@
 > **Actividad 3:** ESTUDIO DE MERCADO  
 > **Proyecto:** Mexamonsters (anteriormente *Mexamonsters*)  
 > **Integrantes del Equipo:**  
-> • **Miembro 1:** Hernández Monroy Diana Victoria (*Product & Growth / Marketing Lead*)  
-> • **Miembro 2:** Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
-> • **Miembro 3:** Carrasco Sánchez Jessica Daniela (*Operations Research & Quants Lead*)  
+> • **Miembro 1:** Carrasco Sánchez Jessica Daniela (*Product & Growth / Marketing Lead*)  
+> • **Miembro 2:** Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)  
+> • **Miembro 3:** Acosta Ayala Kevin Axel (*Operations Research & Quants Lead*)  
 > **Docente:** Rafael Mena  
 > **Grupo:** 501  
 > **Licenciatura:** Ciencias de Datos para Negocios — Universidad Rosario Castellanos  

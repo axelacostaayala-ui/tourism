@@ -11,9 +11,9 @@
 * **Problema Prototípico Semestral:** *Turismo Inteligente Sustentable para México*
 * **Docente Asesor:** Rafael Mena Fernández
 * **Equipo de Estudiantes (Orden Oficial de Integrantes):**
-  1. **Miembro 1:** Hernández Monroy Diana Victoria — *Product & Growth / Marketing Lead*
-  2. **Miembro 2:** Acosta Ayala Kevin Axel — *Data Engineering & Machine Learning Lead*
-  3. **Miembro 3:** Carrasco Sánchez Jessica Daniela — *Operations Research & Quants Lead*
+  1. **Miembro 1:** Carrasco Sánchez Jessica Daniela — *Product & Growth / Marketing Lead*
+  2. **Miembro 2:** Hernández Monroy Diana Victoria — *Data Engineering & Machine Learning Lead*
+  3. **Miembro 3:** Acosta Ayala Kevin Axel — *Operations Research & Quants Lead*
 * **Fecha de Entrega:** Noviembre 2026
 * **Repositorio de Código Abierto:** [github.com/axelacostaayala-ui/tourism](https://github.com/axelacostaayala-ui/tourism)
 
@@ -112,7 +112,7 @@ Para blindar la validez científica y empresarial del proyecto, se construyó un
 
 ## 6. Arquitectura y Almacenamiento de Grandes Volúmenes de Datos (Big Data)
 
-La UCA de *Herramientas para el Almacenamiento de Grandes Volúmenes de Datos* (liderada por el Miembro 2, Axel Acosta) diseñó e implementó una arquitectura híbrida *Medallion Architecture* (Bronze ➔ Silver ➔ Gold) capaz de operar bajo el paradigma **Offline-First**:
+La UCA de *Herramientas para el Almacenamiento de Grandes Volúmenes de Datos* (liderada por el Miembro 2, Victoria Hernández) diseñó e implementó una arquitectura híbrida *Medallion Architecture* (Bronze ➔ Silver ➔ Gold) capaz de operar bajo el paradigma **Offline-First**:
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
@@ -150,7 +150,7 @@ El pipeline de ingesta ejecutó validaciones estandarizadas en Python (`pandas`,
 
 ## 8. Minería de Datos: Patrones Temporales y Capacidad Ociosa
 
-Bajo la coordinación del Miembro 3 (Jessica Carrasco), se aplicaron técnicas de minería de datos y descomposición de series de tiempo sobre el Compendio Estadístico 1995-2024:
+Bajo la coordinación del Miembro 3 (Axel Acosta), se aplicaron técnicas de minería de datos y descomposición de series de tiempo sobre el Compendio Estadístico 1995-2024:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -172,7 +172,7 @@ La UCA generó mapas coropléticos interactivos en Folium ([campana/mapa_interac
 
 ## 9. Modelo de Aprendizaje de Máquina (Machine Learning) y Asistente NLP
 
-El Miembro 2 (Axel Acosta) desarrolló los algoritmos predictivos y de asistencia conversacional:
+El Miembro 2 (Victoria Hernández) desarrolló los algoritmos predictivos y de asistencia conversacional:
 
 ### 9.1. Algoritmo Predictivo del Índice de Saturación Turística (IST)
 Se entrenaron y compararon cuatro arquitecturas de regresión para estimar el IST semanal:
@@ -223,7 +223,7 @@ Para mitigar el 15% de riesgo en las colas superiores de afluencia, la aplicaci�
 
 ## 11. Modelo de Optimización Matemática (Investigación de Operaciones)
 
-Bajo la autoría del Miembro 3 (Jessica Carrasco), se formuló un modelo de **Programación Lineal (LP)** resuelto con el solver *HiGHS* vía `scipy.optimize.linprog`:
+Bajo la autoría del Miembro 3 (Axel Acosta), se formuló un modelo de **Programación Lineal (LP)** resuelto con el solver *HiGHS* vía `scipy.optimize.linprog`:
 
 ### 11.1. Formulación del Problema
 * **Función Objetivo:** Maximizar la derrama económica comunitaria total generada por la campaña, ponderada por el bono de rareza inversa y desestacionalización:
@@ -242,7 +242,7 @@ Bajo la autoría del Miembro 3 (Jessica Carrasco), se formuló un modelo de **Pr
 
 ## 12. Análisis y Estrategia de Mercadotecnia Digital
 
-El Miembro 1 (Victoria Hernández) consolidó el dossier de mercadotecnia fundamentado en tres análisis de mercado:
+El Miembro 1 (Jessica Carrasco) consolidó el dossier de mercadotecnia fundamentado en tres análisis de mercado:
 
 ### 12.1. Diagnóstico del Macroentorno (PESTEL - Actividad 4)
 * **Político:** Alineación con el Programa Sectorial de Turismo 2025-2030 y convenios intermunicipales de fomento artesanal.

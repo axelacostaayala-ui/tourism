@@ -4,7 +4,7 @@
 > *Licenciatura en Ciencias de Datos para Negocios — Universidad Rosario Castellanos*  
 > * **UCA:** Herramientas para el Almacenamiento de Grandes Volúmenes de Datos  
 > * **Incidente Crítico:** *"Cuando los datos del turismo no caben en una sola computadora"*  
-> * **Rol Responsable:** Miembro 2 — Acosta Ayala Kevin Axel (*Data Engineering & ML Lead*)  
+> * **Rol Responsable:** Miembro 2 — Hernández Monroy Diana Victoria (*Data Engineering & ML Lead*)  
 > * **Scripts Ejecutables:**  
 >   * [`notebooks/01_big_data_etl/01_generador_ingesta_eventos.py`](../notebooks/01_big_data_etl/01_generador_ingesta_eventos.py)  
 >   * [`notebooks/01_big_data_etl/02_arquitectura_sqlite_offline_sync.py`](../notebooks/01_big_data_etl/02_arquitectura_sqlite_offline_sync.py)  
