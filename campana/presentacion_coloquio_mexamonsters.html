@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MEXAMONSTERS — Presentación Coloquio 5to Semestre | URC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-obsidian: #0B0D17;
+    --bg-card: #13172A;
+    --bg-card-alt: #181E36;
+    --cyan: #00F0FF;
+    --magenta: #FF007A;
+    --lime: #B8FF00;
+    --purple: #7209B7;
+    --purple-light: #A855F7;
+    --cloud: #F4F6F8;
+    --muted: #9BA6C4;
+    --border: rgba(0, 240, 255, 0.22);
+    --border-soft: rgba(255, 255, 255, 0.10);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: #06070D;
+    color: var(--cloud);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+
+  /* Viewport & 16:9 Stage */
+  #deck-wrapper {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 52px;
+  }
+
+  .slide {
+    display: none;
+    width: min(96vw, calc((100vh - 72px) * 16 / 9));
+    height: min(calc(100vh - 72px), calc(96vw * 9 / 16));
+    background:
+      radial-gradient(circle at 92% 8%, rgba(114, 9, 183, 0.25), transparent 40%),
+      radial-gradient(circle at 8% 92%, rgba(0, 240, 255, 0.12), transparent 42%),
+      var(--bg-obsidian);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(0,240,255,0.08);
+    padding: 28px 38px 24px 38px;
+    position: relative;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .slide.active {
+    display: flex;
+    animation: fadeSlide 0.28s ease-out;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Neo-Codex geometric accent bar at top */
+  .slide::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--cyan) 0%, var(--purple-light) 50%, var(--magenta) 82%, var(--lime) 100%);
+  }
+
+  /* Subtle pixel-codex corner greca */
+  .greca-corner {
+    position: absolute;
+    bottom: 10px;
+    right: 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: rgba(244, 246, 248, 0.35);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Header of content slides */
+  .slide-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border-soft);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    gap: 16px;
+  }
+
+  .slide-kicker {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 4px;
+  }
+
+  .slide-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(19px, 2.2vw, 27px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: #FFFFFF;
+  }
+
+  .speaker-pill {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    border: 1px solid;
+    white-space: nowrap;
+  }
+  .pill-m1 { background: rgba(255, 0, 122, 0.14); border-color: rgba(255, 0, 122, 0.55); color: #FF7AB8; }
+  .pill-m2 { background: rgba(0, 240, 255, 0.12); border-color: rgba(0, 240, 255, 0.55); color: var(--cyan); }
+  .pill-m3 { background: rgba(184, 255, 0, 0.12); border-color: rgba(184, 255, 0, 0.55); color: var(--lime); }
+
+  /* Body layouts */
+  .slide-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .grid-2-asym {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .grid-2-rev {
+    display: grid;
+    grid-template-columns: 0.88fr 1.12fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  /* Cards & visual containers */
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+  }
+  .card-cyan { border-color: rgba(0, 240, 255, 0.35); }
+  .card-magenta { border-color: rgba(255, 0, 122, 0.38); }
+  .card-lime { border-color: rgba(184, 255, 0, 0.35); }
+  .card-purple { border-color: rgba(168, 85, 247, 0.45); }
+
+  .card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .card p, .card li {
+    font-size: clamp(11px, 1.05vw, 13px);
+    line-height: 1.42;
+    color: #D7DEEE;
+  }
+
+  .card ul {
+    padding-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  /* KPI Boxes */
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .kpi-box {
+    background: linear-gradient(180deg, rgba(24, 30, 54, 0.95), rgba(13, 17, 34, 0.95));
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 11px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .kpi-val {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(18px, 2vw, 25px);
+    font-weight: 900;
+    line-height: 1.1;
+  }
+  .kpi-lbl {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .kpi-sub {
+    font-size: 10.5px;
+    color: #CBD5E1;
+  }
+
+  .text-cyan { color: var(--cyan); }
+  .text-magenta { color: #FF4DA6; }
+  .text-lime { color: var(--lime); }
+  .text-purple { color: #C084FC; }
+  .text-gold { color: #FFD700; }
+
+  /* Chart Image Containers */
+  .chart-frame {
+    background: #FFFFFF;
+    border-radius: 9px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex: 1;
+    min-height: 0;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+  }
+  .chart-frame img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .chart-caption {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 4px;
+    text-align: center;
+  }
+
+  /* Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: clamp(10.5px, 0.98vw, 12px);
+  }
+  table.data-table th {
+    background: rgba(0, 240, 255, 0.12);
+    color: var(--cyan);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.35);
+    font-size: 10.5px;
+    text-transform: uppercase;
+  }
+  table.data-table td {
+    padding: 5.5px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    color: #E2E8F0;
+  }
+  table.data-table tr.highlight-row td {
+    background: rgba(184, 255, 0, 0.10);
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+  }
+  .b-leg { background: rgba(255, 215, 0, 0.18); color: #FFD700; border: 1px solid rgba(255, 215, 0, 0.5); }
+  .b-epi { background: rgba(168, 85, 247, 0.22); color: #D8B4FE; border: 1px solid rgba(168, 85, 247, 0.5); }
+  .b-rar { background: rgba(0, 240, 255, 0.16); color: var(--cyan); border: 1px solid rgba(0, 240, 255, 0.45); }
+  .b-com { background: rgba(156, 163, 175, 0.18); color: #CBD5E1; border: 1px solid rgba(156, 163, 175, 0.4); }
+
+  /* Cover slide styling */
+  .cover-layout {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .cover-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(34px, 4.4vw, 54px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    background: linear-gradient(90deg, #FFFFFF 0%, var(--cyan) 55%, var(--lime) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.05;
+    margin: 8px 0;
+  }
+  .cover-subtitle {
+    font-size: clamp(14px, 1.5vw, 19px);
+    font-weight: 600;
+    color: #E2E8F0;
+    line-height: 1.35;
+    margin-bottom: 14px;
+  }
+  .cover-quote {
+    border-left: 3px solid var(--magenta);
+    padding-left: 12px;
+    font-style: italic;
+    color: #CBD5E1;
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+  .team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .team-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 9px;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .team-role {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .team-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+  .team-time {
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* UCA Chain Pipeline */
+  .uca-chain {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    flex: 1;
+  }
+  .uca-step {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .uca-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    letter-spacing: 1px;
+    line-height: 1;
+  }
+  .uca-arrow-banner {
+    background: linear-gradient(90deg, rgba(0,240,255,0.12), rgba(255,0,122,0.16), rgba(184,255,0,0.14));
+    border: 1px solid rgba(0,240,255,0.35);
+    border-radius: 8px;
+    padding: 9px 14px;
+    text-align: center;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  /* Swatch bar */
+  .swatches {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+  }
+  .swatch {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    padding: 3px 7px;
+    font-size: 10px;
+    font-weight: 600;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* Formula box */
+  .formula-box {
+    background: rgba(0, 240, 255, 0.07);
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12px;
+    color: var(--cyan);
+    text-align: center;
+  }
+
+  /* Chat bubble */
+  .chat-bubble {
+    background: rgba(114, 9, 183, 0.18);
+    border: 1px solid rgba(168, 85, 247, 0.45);
+    border-radius: 10px;
+    padding: 10px 13px;
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: #F3E8FF;
+  }
+
+  /* Presenter Notes Drawer */
+  #notes-panel {
+    display: none;
+    position: fixed;
+    bottom: 58px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(92vw, 960px);
+    max-height: 28vh;
+    overflow-y: auto;
+    background: rgba(11, 13, 23, 0.96);
+    border: 1px solid var(--cyan);
+    border-radius: 10px;
+    padding: 14px 18px;
+    z-index: 50;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.85);
+  }
+  #notes-panel.open { display: block; }
+  #notes-panel h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  #notes-content {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #E2E8F0;
+  }
+
+  /* Bottom Navigation Controls */
+  #controls-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    height: 50px;
+    background: rgba(11, 13, 23, 0.96);
+    border-top: 1px solid var(--border-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 100;
+  }
+
+  .ctrl-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn-ctrl {
+    background: var(--bg-card-alt);
+    color: var(--cloud);
+    border: 1px solid var(--border-soft);
+    border-radius: 7px;
+    padding: 6px 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .btn-ctrl:hover { border-color: var(--cyan); color: var(--cyan); }
+  .btn-primary { background: rgba(0, 240, 255, 0.14); border-color: rgba(0, 240, 255, 0.5); color: var(--cyan); }
+  .btn-magenta { background: rgba(255, 0, 122, 0.16); border-color: rgba(255, 0, 122, 0.55); color: #FF7AB8; }
+
+  #progress-track {
+    width: 180px;
+    height: 6px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  #progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--cyan), var(--magenta), var(--lime));
+    width: 8.33%;
+    transition: width 0.25s ease;
+  }
+
+  #slide-counter {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #FFFFFF;
+    min-width: 58px;
+    text-align: center;
+  }
+
+  #timer-display {
+    font-family: 'Consolas', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--lime);
+    background: rgba(184, 255, 0, 0.1);
+    border: 1px solid rgba(184, 255, 0, 0.35);
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+
+  /* Print / Export PDF Mode: 1 slide per widescreen 16:9 page */
+  @media print {
+    @page { size: 13.333in 7.5in; margin: 0; }
+    html, body {
+      width: 13.333in;
+      height: auto;
+      overflow: visible !important;
+      background: #0B0D17 !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    #controls-bar, #notes-panel { display: none !important; }
+    #deck-wrapper {
+      display: block !important;
+      width: 13.333in !important;
+      height: auto !important;
+      padding: 0 !important;
+    }
+    .slide {
+      display: flex !important;
+      width: 13.333in !important;
+      height: 7.5in !important;
+      padding: 28px 40px 24px 40px !important;
+      border-radius: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+      page-break-after: always;
+      break-after: page;
+    }
+    .slide:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div id="deck-wrapper">
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 1: PORTADA OFICIAL URC                                         -->
+  <!-- =================================================================== -->
+  <section class="slide active" data-notes="<strong>[Jessica — 00:00 a 00:30]</strong> Buenos días, miembros del sínodo evaluador y profesor Rafael Mena. Presentamos <em>Mexamonsters</em>: una campaña publicitaria inteligente sustentada en Ciencia de Datos para redistribuir los flujos turísticos en el Estado de México a lo largo del Corredor del Tren Interurbano 'El Insurgente'. Expondremos en 15 minutos articulando nuestras 6 UCAs.">
+    <div class="slide-header" style="border-bottom:none; margin-bottom:4px;">
+      <div>
+        <div class="slide-kicker">Universidad Rosario Castellanos · Licenciatura en Ciencias de Datos para Negocios</div>
+        <div style="font-size:12px; color:var(--muted);">Coloquio de 5to Semestre · Ciclo 2026-2 · Grupo 501 · Problema Prototípico: <em>Turismo Inteligente Sustentable para México</em></div>
+      </div>
+      <div class="speaker-pill pill-m1">⏱️ Defensa Oral: 15 Minutos Exactos</div>
+    </div>
+
+    <div class="cover-layout">
+      <div>
+        <span class="badge b-leg" style="margin-bottom:6px;">EVIDENCIA INTEGRADORA · CORREDOR TREN EL INSURGENTE (EDOMEX)</span>
+        <div class="cover-brand">MEXAMONSTERS</div>
+        <div class="cover-subtitle">Campaña Publicitaria Inteligente y Sistema Analítico de Ciencia de Datos para la Redistribución Sustentable de Flujos Turísticos</div>
+        <div class="cover-quote">«No viajes donde todos van; despierta a las criaturas que custodian nuestras raíces.»</div>
+
+        <div class="kpi-row" style="grid-template-columns: repeat(3, 1fr); margin-top: 8px;">
+          <div class="kpi-box">
+            <div class="kpi-val text-cyan">6 UCAs</div>
+            <div class="kpi-lbl">Articulación 360°</div>
+            <div class="kpi-sub">Big Data a Mercadotecnia</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val text-magenta">$4.24M</div>
+            <div class="kpi-lbl">Derrama Neta (+95.7%)</div>
+            <div class="kpi-sub">15 comercios afiliados</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val text-lime">117.1 t</div>
+            <div class="kpi-lbl">CO₂ Evitado</div>
+            <div class="kpi-sub">Tren Eléctrico vs. Auto</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-list">
+        <div style="font-family:'Montserrat',sans-serif; font-size:11px; font-weight:800; letter-spacing:1.4px; color:var(--cyan); text-transform:uppercase; margin-bottom:2px;">Equipo de Exposición (Grupo 501)</div>
+
+        <div class="team-item" style="border-left: 4px solid var(--magenta);">
+          <div class="team-role text-magenta">Miembro 1 · Product &amp; Growth / Marketing Lead</div>
+          <div class="team-name">Carrasco Sánchez Jessica Daniela</div>
+          <div class="team-time">Bloque 1 (00:00 – 05:00): Problema, Estrategia y Campaña</div>
+        </div>
+
+        <div class="team-item" style="border-left: 4px solid var(--cyan);">
+          <div class="team-role text-cyan">Miembro 2 · Data Engineering &amp; ML Lead</div>
+          <div class="team-name">Hernández Monroy Diana Victoria</div>
+          <div class="team-time">Bloque 2 (05:00 – 10:00): Big Data Offline, ML y Chatbot NLP</div>
+        </div>
+
+        <div class="team-item" style="border-left: 4px solid var(--lime);">
+          <div class="team-role text-lime">Miembro 3 · Operations Research &amp; Quants Lead</div>
+          <div class="team-name">Acosta Ayala Kevin Axel</div>
+          <div class="team-time">Bloque 3 (10:00 – 15:00): Monte Carlo, Optimización IO e Impacto</div>
+        </div>
+
+        <div style="font-size:11px; color:var(--muted); margin-top:4px; padding-left:4px;">
+          <strong>Docente Asesor:</strong> Mtro. Rafael Mena Fernández · <strong>Entidad:</strong> Estado de México
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>NEO-CÓDICE &amp; DATA SCIENCE</span> <span>01 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 2: PLANTEAMIENTO DEL PROBLEMA Y EVIDENCIA DE MINERÍA DE DATOS  -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Jessica — 00:30 a 01:45]</strong> El turismo en México sufre una falla estructural: saturación en pocos polos urbanos y abandono en pueblos vecinos. Al analizar 30 años del CETM 2024 de SECTUR, descubrimos el 'Valle de Septiembre' (48.3% de ocupación) y que en el Tren El Insurgente, mientras Observatorio y Santa Fe llegan al 75%-95% de saturación, Zinacantepec, Metepec y Lerma operan con más del 68% de capacidad ociosa.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Planteamiento del Problema &amp; Evidencia de Minería de Datos (CETM 1995–2024)</div>
+        <h2 class="slide-title">Overtourism vs. Capacidad Ociosa en el Corredor "El Insurgente"</h2>
+      </div>
+      <div class="speaker-pill pill-m1">Bloque 1 · Jessica Carrasco (00:30–01:45)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="card card-magenta" style="padding: 9px 14px; flex: 0 0 auto;">
+        <p style="font-size:12.5px;"><strong class="text-magenta">Pregunta Central:</strong> ¿Cómo diseñar una campaña publicitaria basada en Ciencia de Datos que promueva estratégicamente destinos emergentes del <strong>Estado de México</strong>, redistribuya flujos desde polos saturados y genere derrama económica local reduciendo el impacto ambiental?</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-cyan">
+          <h3>📊 Patrón Espacial: Saturación en CDMX vs. Oportunidad en Edomex</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig1_indice_saturacion_y_rarezas.png" alt="Índice de Saturación Turística y Rareza Inversa" />
+          </div>
+          <p class="chart-caption"><strong>Hallazgo:</strong> Observatorio (IST 0.95) y Santa Fe (0.75) se saturan, mientras Zinacantepec (0.21), Toluca (0.30), Metepec (0.31) y Lerma (0.31) tienen &gt;68% de capacidad libre.</p>
+        </div>
+
+        <div class="card card-lime">
+          <h3>📅 Patrón Temporal (30 Años SECTUR): El "Valle de Septiembre"</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig4_estacionalidad_temporadas_mexico.png" alt="Estacionalidad Turística en México CETM 2024" />
+          </div>
+          <p class="chart-caption"><strong>Hallazgo:</strong> Picos en Julio (62.4%), Marzo (59.2%) y Noviembre (59.1%) frente a caída crítica en Septiembre (48.3%, Índice 86.3) — objetivo prioritario de nuestra campaña contracíclica.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>MINERÍA DE DATOS &amp; DIAGNÓSTICO</span> <span>02 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 3: ARTICULACIÓN INTERDISCIPLINARIA DE LAS 6 UCAs               -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Jessica — 01:45 a 03:15]</strong> Cumpliendo la exigencia central del Coloquio, ninguna asignatura trabaja aislada. Esta cadena demuestra cómo los datos crudos pasan por Big Data y Minería para descubrir segmentos, luego Machine Learning fija la Rareza Inversa, Monte Carlo acota el riesgo de saturar fondas y la Optimización Matemática dicta el presupuesto exacto que ejecuta Mercadotecnia Digital.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Articulación Transversal del Proyecto (Criterio Clave de la Rúbrica)</div>
+        <h2 class="slide-title">Cómo las 6 UCAs Alimentan la Campaña Publicitaria Inteligente</h2>
+      </div>
+      <div class="speaker-pill pill-m1">Bloque 1 · Jessica Carrasco (01:45–03:15)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="uca-chain">
+        <div class="uca-step card-cyan">
+          <div>
+            <div class="uca-num text-cyan">01 · BIG DATA</div>
+            <h3 style="margin:4px 0 6px;">Almacenamiento &amp; Offline-First</h3>
+            <p>Integra 30 años CETM, aforos SICT y telemetría móvil en Arquitectura Medallion + caché <strong>SQLite (108 KB)</strong> con firma antifraude <strong>SHA-256</strong>.</p>
+          </div>
+          <div class="badge b-rar" style="margin-top:8px;">Entrega → Datos limpios sin internet</div>
+        </div>
+
+        <div class="uca-step card-cyan">
+          <div>
+            <div class="uca-num text-cyan">02 · MINERÍA DE DATOS</div>
+            <h3 style="margin:4px 0 6px;">Estacionalidad &amp; Clustering</h3>
+            <p>Identifica el Valle de Septiembre (48.3%), capacidad ociosa de fin de semana y segmenta mediante <strong>K-Means (K=3)</strong> los perfiles reales de viajeros.</p>
+          </div>
+          <div class="badge b-rar" style="margin-top:8px;">Entrega → 3 Buyer Personas cuantificados</div>
+        </div>
+
+        <div class="uca-step card-purple">
+          <div>
+            <div class="uca-num text-purple">03 · MACHINE LEARNING</div>
+            <h3 style="margin:4px 0 6px;">Rareza Inversa &amp; Chatbot IA</h3>
+            <p><strong>Gradient Boosting (R²=0.9899)</strong> predice el IST dinámico; Recomendador Coseno personaliza rutas y <strong>"El Nahual Guía"</strong> da pistas en copla.</p>
+          </div>
+          <div class="badge b-epi" style="margin-top:8px;">Entrega → Multiplicadores &amp; Rutas</div>
+        </div>
+
+        <div class="uca-step card-lime">
+          <div>
+            <div class="uca-num text-lime">04 · ESTOCÁSTICOS</div>
+            <h3 style="margin:4px 0 6px;">Simulación Monte Carlo</h3>
+            <p><strong>10,000 iteraciones</strong> modelan clima, viralidad y gasto; calcula IC 95% y riesgo de saturación (&lt;16%) activando <strong>Enfriamiento Dinámico</strong>.</p>
+          </div>
+          <div class="badge b-leg" style="margin-top:8px;">Entrega → Protocolo anti-colapso</div>
+        </div>
+
+        <div class="uca-step card-lime">
+          <div>
+            <div class="uca-num text-lime">05 · INV. OPERACIONES</div>
+            <h3 style="margin:4px 0 6px;">Optimización LP (HiGHS)</h3>
+            <p><strong>93 variables de decisión</strong> optimizan $250,000 MXN entre 4 nodos, 4 canales, 3 temporadas y 15 comercios respetando capacidad de carga.</p>
+          </div>
+          <div class="badge b-leg" style="margin-top:8px;">Entrega → Reparto exacto &amp; Precios Sombra</div>
+        </div>
+
+        <div class="uca-step card-magenta" style="background: linear-gradient(160deg, rgba(255,0,122,0.16), rgba(19,23,42,0.96));">
+          <div>
+            <div class="uca-num text-magenta">06 · MERCADOTECNIA</div>
+            <h3 style="margin:4px 0 6px;">Campaña "Mexamonsters"</h3>
+            <p>Traduce cada modelo en Branding <strong>Neo-Códice</strong>, guiones TikTok/Reels, tótems QR en andenes, cupones OTP (25% OFF) y tablero de KPIs.</p>
+          </div>
+          <div class="badge b-epi" style="margin-top:8px; border-color:var(--magenta); color:#FF7AB8;">Producto Integrador Final</div>
+        </div>
+      </div>
+
+      <div class="uca-arrow-banner">
+        CADENA DE VALOR: Datos Oficiales + Telemetría ➔ Patrones y Buyer Personas ➔ Predicción de Rareza Inversa ➔ Control de Riesgo Estocástico ➔ Presupuesto Óptimo ➔ Campaña Sustentable
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>INTEGRACIÓN INTERDISCIPLINARIA</span> <span>03 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 4: CAMPAÑA PUBLICITARIA INTELIGENTE, BRANDING Y BUYER PERSONAS -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Jessica — 03:15 a 05:00]</strong> Nuestra campaña 'El Despertar de los Mexamonsters' usa el sistema visual Neo-Códice y ataca 3 segmentos validados por K-Means: Rodrigo (gamer en TikTok), Valeria (turista consciente en Instagram) y la Familia Morales (captada en andenes del tren mediante tótems QR). El incentivo central es la Rareza Inversa con cupones OTP de 4 dígitos sin hardware para 15 negocios locales. Cedo la palabra a mi compañera Victoria para la ingeniería de datos y Machine Learning.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Producto Principal · UCA Mercadotecnia Digital (PESTEL + Benchmarking + Buyer Personas)</div>
+        <h2 class="slide-title">Campaña "El Despertar de los Mexamonsters": Branding, Audiencias y Medios</h2>
+      </div>
+      <div class="speaker-pill pill-m1">Bloque 1 · Jessica Carrasco (03:15–05:00)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-3">
+        <div class="card card-purple">
+          <h3>🎮 Clúster 1: Rodrigo Morales (32.1%)</h3>
+          <p><strong>Perfil:</strong> Joven gamer Gen Z (18–25 años). Movilidad 7.8 km/día; busca exclusividad (<em>loot</em> y <em>tier legendario</em>).</p>
+          <ul>
+            <li><strong>Destino ancla:</strong> Zinacantepec (<em>Xinán</em> — <span class="badge b-leg">Legendario ×3.0</span>).</li>
+            <li><strong>Canal:</strong> TikTok Spark Ads (9:16, 12s) y comunidades Discord.</li>
+            <li><strong>Beneficio:</strong> 25% OFF en expedición al Nevado y barbacoa local.</li>
+          </ul>
+        </div>
+
+        <div class="card card-cyan">
+          <h3>🏺 Clúster 2: Valeria Silva (22.8%)</h3>
+          <p><strong>Perfil:</strong> Viajera consciente (26–35 años). Ticket alto ($485 MXN); valora comercio justo, cultura y baja huella de CO₂.</p>
+          <ul>
+            <li><strong>Destinos ancla:</strong> Metepec (<em>Barrotépetl</em>) y Lerma (<em>Acatl-Tule</em> — <span class="badge b-epi">Épico</span>).</li>
+            <li><strong>Canal:</strong> Carruseles/Reels de Instagram (30s) y Google Maps Search.</li>
+            <li><strong>Beneficio:</strong> 15%–20% directo en Taller Soteno y cestería de tule.</li>
+          </ul>
+        </div>
+
+        <div class="card card-magenta">
+          <h3>👨‍👩‍👧‍👦 Clúster 3: Familia Morales (45.1%)</h3>
+          <p><strong>Perfil:</strong> Padres trabajadores (35–50 años). Ticket familiar $920 MXN; alta tasa de canje (31.5%); buscan paseo seguro y económico.</p>
+          <ul>
+            <li><strong>Destinos ancla:</strong> Toluca Centro (<em>Mosco</em>) y Lerma (trayectos accesibles).</li>
+            <li><strong>Canal:</strong> <strong>Tótems QR en Andenes del Tren</strong> (CAC $14 MXN) y Facebook Ads.</li>
+            <li><strong>Beneficio:</strong> Cupones OTP de 4 dígitos (<code>BND-4821</code>) en fondas locales.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-2" style="flex: 0 0 auto;">
+        <div class="card" style="padding:10px 14px;">
+          <h3>🎨 Identidad Visual "Neo-Códice &amp; Ciencia de Datos"</h3>
+          <div class="swatches">
+            <span class="swatch"><span class="dot" style="background:#0B0D17; border:1px solid #fff;"></span>#0B0D17 Obsidiana</span>
+            <span class="swatch"><span class="dot" style="background:#00F0FF;"></span>#00F0FF Tren/Datos</span>
+            <span class="swatch"><span class="dot" style="background:#FF007A;"></span>#FF007A CTA/OTP</span>
+            <span class="swatch"><span class="dot" style="background:#B8FF00;"></span>#B8FF00 Eco-CO₂</span>
+            <span class="swatch"><span class="dot" style="background:#7209B7;"></span>#7209B7 Legendario</span>
+          </div>
+        </div>
+        <div class="card" style="padding:10px 14px;">
+          <h3>🏆 Ventaja Competitiva (Benchmarking vs. Pokémon GO / TripAdvisor)</h3>
+          <p>A diferencia de apps <em>pay-to-win</em> sin retorno físico, Mexamonsters <strong>paga con valor real en 15 MIPYMES</strong>, opera <strong>sin internet</strong> y valida descuentos sin comisiones ni terminales bancarias.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>MERCADOTECNIA DIGITAL &amp; BRAND BOOK</span> <span>04 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 5: BIG DATA Y ARQUITECTURA OFFLINE-FIRST                       -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Victoria — 05:00 a 06:30]</strong> Gracias, Jessica. Para operar esta campaña sobre millones de registros heterogéneos y zonas sin cobertura celular como el Nevado de Toluca o las Ciénegas de Lerma, diseñamos una Arquitectura Medallion (Bronze, Silver, Gold) acoplada a un motor Edge Offline-First en SQLite de solo 108 KB. Cuando el usuario escanea un QR sin internet, sellamos el evento con SHA-256 y descartamos coordenadas GPS crudas a las 24 horas para proteger su privacidad.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">UCA Herramientas para el Almacenamiento de Grandes Volúmenes (Big Data)</div>
+        <h2 class="slide-title">Arquitectura Data Lakehouse Medallion + Motor Edge Offline-First</h2>
+      </div>
+      <div class="speaker-pill pill-m2">Bloque 2 · Diana Victoria Hernández (05:00–06:30)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="kpi-row">
+        <div class="kpi-box">
+          <div class="kpi-val text-cyan">30 Años</div>
+          <div class="kpi-lbl">Histórico CETM 2024</div>
+          <div class="kpi-sub">360 meses + 1,896 aeropuertos</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val text-lime">108 KB</div>
+          <div class="kpi-lbl">SQLite Offline Cache</div>
+          <div class="kpi-sub">mexamonsters_offline_cache.db</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val text-magenta">SHA-256</div>
+          <div class="kpi-lbl">Antifraude Sin Señal</div>
+          <div class="kpi-sub">Cola Outbox + OTP 4 dígitos</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val text-purple">-99.3%</div>
+          <div class="kpi-lbl">Compactación Gold</div>
+          <div class="kpi-sub">50 particiones analíticas</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-cyan">
+          <h3>🏗️ Flujo de Datos (NIST Reference Architecture)</h3>
+          <ul>
+            <li><strong>Capa Bronze (Raw Inmutable):</strong> Series SECTUR/DataTur, aforos SICT, microdatos DENUE INEGI y eventos JSON de telemetría móvil.</li>
+            <li><strong>Capa Silver (Limpia &amp; PostGIS):</strong> Normalización automática de escalas históricas (decimales vs. % y miles), geocercas de <strong>50 metros</strong> y enlaces profundos peatonales (<em>Google Maps Deeplinking</em>) para los 12 POIs.</li>
+            <li><strong>Capa Gold (Analítica):</strong> Particiones agregadas por estación/horario (<code>bigdata_particiones_eventos_gold.csv</code>) listas para ML, Monte Carlo e IO.</li>
+            <li><strong>Capa Edge Móvil (Offline-First):</strong> Al recuperar señal en la estación del tren, sincroniza la cola Outbox firmada sin pérdida de logros.</li>
+          </ul>
+        </div>
+
+        <div class="card card-purple">
+          <h3>🔐 Incidente Crítico: Gobernanza, Ética y Privacidad</h3>
+          <div class="formula-box" style="font-size:11px; margin-bottom:4px;">
+            Firma = SHA256(ID_Usuario || ID_POI || Token_QR || Timestamp || Salt)
+          </div>
+          <ul>
+            <li><strong>Privacidad por Diseño (TTL = 24 h):</strong> Los pings crudos de GPS se agregan por nodo y se <strong>descartan a las 24 horas</strong>, impidiendo rastrear domicilios o rutinas privadas de los turistas.</li>
+            <li><strong>Control Anti-Traslado de Saturación:</strong> Al actualizarse las particiones Gold con canjes en tiempo real, el sistema alerta al modelo ML para ajustar rarezas antes de que un pueblo emergente se sobrecargue.</li>
+            <li><strong>Sin Hardware para Locatarios:</strong> Cada cupón offline genera un código corto verificable (ej. <code>BND-4821</code>) compatible con cualquier fonda o artesano.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>BIG DATA &amp; OFFLINE-FIRST ENGINE</span> <span>05 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 6: MACHINE LEARNING — PREDICCIÓN DEL IST Y RAREZA INVERSA      -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Victoria — 06:30 a 08:15]</strong> En Aprendizaje de Máquina comparamos 4 algoritmos sobre 2,520 observaciones espaciotemporales con validación cruzada 5-Fold. La Regresión Lineal Ridge fracasó (R²=0.61) porque las estaciones de CDMX se llenan entre semana y los pueblos de Edomex en fin de semana. Nuestro campeón, Gradient Boosting Regressor, logró un R² de 0.9899 en prueba, RMSE de 0.0294 y 91.7% de exactitud asignando la Rareza Inversa.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">UCA Aprendizaje de Máquina · Modelo Supervisado (N = 2,520 | 5-Fold Cross-Validation)</div>
+        <h2 class="slide-title">Predicción Dinámica del Índice de Saturación (IST) y Rareza Inversa</h2>
+      </div>
+      <div class="speaker-pill pill-m2">Bloque 2 · Diana Victoria Hernández (06:30–08:15)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-2">
+        <div class="card card-cyan">
+          <h3>📈 Validación de Modelos: Gradient Boosting Campeón</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig10_ml_desempeno_modelos_ist.png" alt="Comparación de Modelos ML y Ajuste IST" />
+          </div>
+          <table class="data-table" style="margin-top:4px;">
+            <thead>
+              <tr><th>Modelo</th><th>R² Test</th><th>CV 5-Fold</th><th>RMSE</th><th>Exactitud Rareza</th></tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row"><td>Gradient Boosting</td><td>0.9899</td><td>0.9900</td><td>0.0294</td><td>91.67%</td></tr>
+              <tr><td>Random Forest</td><td>0.9833</td><td>0.9843</td><td>0.0377</td><td>90.87%</td></tr>
+              <tr><td>Decision Tree CART</td><td>0.9696</td><td>0.9742</td><td>0.0509</td><td>89.29%</td></tr>
+              <tr><td>Ridge (Lineal Base)</td><td>0.6097</td><td>0.6092</td><td>0.1823</td><td>50.20%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card card-purple">
+          <h3>🧠 Interpretabilidad y Activación Dinámica de Rarezas</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig11_ml_importancia_variables_y_rareza.png" alt="Importancia de Variables y Predicción Dinámica IST" />
+          </div>
+          <p class="chart-caption"><strong>Decisión Comercial:</strong> Ubicación (52.7%), bloque horario (12.9%), día (10.8%), índice CETM (6.0%) y lluvia (5.6%) determinan cuándo encender multiplicadores <strong>Legendarios (×3.0)</strong> en Zinacantepec, Metepec y Lerma.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>MACHINE LEARNING · GRADIENT BOOSTING</span> <span>06 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 7: MOTOR DE RECOMENDACIÓN Y CHATBOT NLP "EL NAHUAL GUÍA"       -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Victoria — 08:15 a 09:30]</strong> Además de predecir saturación, el ML personaliza la experiencia del viajero con dos sistemas: un Recomendador Híbrido que combina 70% de Similitud Coseno de preferencias con 30% de premio a la capacidad libre (1 - IST), enviando a cada perfil a su pueblo ideal; y 'El Nahual Guía', un clasificador NLP basado en TF-IDF y Softmax que interpreta 6 intenciones con más de 90% de confianza y responde en copla tradicional.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Personalización Sustentable &amp; Procesamiento de Lenguaje Natural (NLP)</div>
+        <h2 class="slide-title">Recomendador de Rutas Consciente de Capacidad y Chatbot "El Nahual Guía"</h2>
+      </div>
+      <div class="speaker-pill pill-m2">Bloque 2 · Diana Victoria Hernández (08:15–09:30)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-2-asym">
+        <div class="card card-cyan">
+          <h3>🧭 Motor de Recomendación Híbrido (Similitud Coseno + Holgura IST)</h3>
+          <div class="formula-box">Score(u, i, t) = 0.70 · SimilitudCoseno(v_u, a_i) + 0.30 · (1 − IST_predicho)</div>
+          <div class="chart-frame">
+            <img src="kpis/fig12_ml_matriz_recomendacion_rutas.png" alt="Matriz de Recomendación de Rutas por Perfil" />
+          </div>
+          <p class="chart-caption">Envía a <strong>Jóvenes/Familias</strong> a Zinacantepec y Lerma (Legendario/Épico), a <strong>Turistas Culturales</strong> a Metepec y a <strong>Adultos Mayores</strong> a rutas 100% planas en Toluca Centro.</p>
+        </div>
+
+        <div class="card card-purple">
+          <h3>🦊 Chatbot IA "El Nahual Guía" (<code>chatbot_nahual_nlp.pkl</code>)</h3>
+          <ul>
+            <li><strong>Arquitectura NLP:</strong> Vectorizador híbrido TF-IDF (unigramas, bigramas y raíces morfológicas en español, 896 features) + Clasificador Multiclase L2 calibrado con Softmax.</li>
+            <li><strong>6 Intenciones:</strong> Acertijos en verso, gastronomía/cupones, rutas de tren, lore cultural, soporte offline y <em>La Ventana del Tiempo</em>.</li>
+            <li><strong>Confianza de inferencia:</strong> <strong>90.7% – 94.2%</strong> en consultas de campo.</li>
+          </ul>
+          <div class="chat-bubble" style="margin-top:4px;">
+            <strong>🗣️ Viajero:</strong> <em>"Nahual, dame un acertijo en rima para encontrar al guardián de Zinacantepec"</em><br/>
+            <span style="color:var(--cyan); font-size:10.5px;">➔ Intención: PISTA_ACERTIJO_POI (94.2%) | Nodo: EST-01</span><br/>
+            <strong>🦊 Nahual Guía:</strong> «Donde el viento besa la nieve del gran Xinantécatl ancestral, busca primero el claustro franciscano del Museo Virreinal; mira la Pila Monolítica tallada por manos de antaño, y sube al sendero donde el coyote cuida su rebaño.»
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>RECOMENDADOR &amp; NLP CONVERSACIONAL</span> <span>07 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 8: ÉTICA ALGORÍTMICA, NEGOCIO ESCALABLE Y PROTOTIPO MVP        -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Victoria — 09:30 a 10:00]</strong> Para cerrar mi bloque, respondemos a la reflexión ética del Incidente Crítico: si un algoritmo puede predecir dónde estarán los turistas, también puede decidir dónde deberían estar de forma justa, invirtiendo el sesgo de popularidad de las apps comerciales. Además, este sistema ya cuenta con un prototipo web interactivo funcional y es escalable como SaaS para gobiernos estatales. Ahora mi compañero Axel explicará la simulación de riesgos y la optimización matemática.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Reflexión Ética de ML, Modelo de Negocio Escalable y Prototipo Funcional</div>
+        <h2 class="slide-title">De la Predicción a la Justicia Territorial: Ética y Escalabilidad</h2>
+      </div>
+      <div class="speaker-pill pill-m2">Bloque 2 · Diana Victoria Hernández (09:30–10:00)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-3">
+        <div class="card card-cyan">
+          <h3>⚖️ Corrección del Sesgo de Popularidad</h3>
+          <p>Las plataformas tradicionales concentran el 90% de las recomendaciones en destinos ya saturados por volumen de reseñas.</p>
+          <ul>
+            <li>Nuestro término <code>(1 − IST)</code> <strong>invierte el sesgo</strong> a favor de comunidades con baja huella digital.</li>
+            <li>El ML actúa como <strong>apoyo a la decisión humana</strong>, subordinado siempre a límites ecológicos y comunitarios.</li>
+          </ul>
+        </div>
+
+        <div class="card card-magenta">
+          <h3>💼 Escalabilidad Comercial (Smart Destination SaaS)</h3>
+          <p>Empaquetable como producto B2G / B2B2C con ingresos recurrentes sin cobrar comisiones abusivas a las MIPYMES:</p>
+          <ul>
+            <li><strong>Licenciamiento B2G:</strong> Suscripción para Secretarías de Turismo y operadores ferroviarios/teleféricos (Cablebús, Mexicable, Tren Maya).</li>
+            <li><strong>Cero Comisión Local:</strong> Fondas y artesanos participan gratis; se financia vía presupuestos públicos de fomento y patrocinios verdes.</li>
+          </ul>
+        </div>
+
+        <div class="card card-lime">
+          <h3>📱 Prototipo Interactivo del MVP (4 Flujos)</h3>
+          <p>Validado en <code>prototipo_interactivo_mvp.html</code> con experiencia completa:</p>
+          <ul>
+            <li><strong>1. Radar Geolocalizado:</strong> Detección de criaturas con modo offline.</li>
+            <li><strong>2. Misión POI + QR:</strong> Validación en sitio y filtro <em>Ventana del Tiempo</em>.</li>
+            <li><strong>3. Carta Viva 2D:</strong> Microanimación ligera + Lore cultural.</li>
+            <li><strong>4. Wallet de Bendiciones:</strong> Código OTP de 4 dígitos para locatarios.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card" style="padding:11px 16px; border-color:rgba(168,85,247,0.45); background:rgba(114,9,183,0.12); flex:0 0 auto;">
+        <p style="text-align:center; font-size:13px;"><strong>Pregunta de Reflexión Final (ML):</strong> <em>«Si un algoritmo puede predecir dónde estarán los turistas, ¿puede ayudarnos a decidir dónde deberían estar?»</em> — <strong class="text-lime">Sí:</strong> al acoplar la predicción del IST con la Rareza Inversa, transformamos la analítica en un instrumento de desarrollo comunitario equitativo.</p>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>ÉTICA, ESCALABILIDAD &amp; MVP</span> <span>08 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 9: MODELOS ESTOCÁSTICOS — SIMULACIÓN MONTE CARLO               -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Axel — 10:00 a 11:30]</strong> Gracias, Victoria. Sin embargo, toda campaña enfrenta incertidumbre: ¿qué pasa si un video en TikTok se vuelve viral y colapsa una fonda familiar, o si llueve todo el mes? En Modelos Estocásticos corrimos 10,000 simulaciones Monte Carlo variando clima, gasto, viralidad y tasa de canje. Cuantificamos intervalos de confianza al 95%, un riesgo de saturación controlado de 13.4% a 16.0%, y diseñamos el Protocolo de Enfriamiento Dinámico al 85% de aforo.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">UCA Modelos Estocásticos · Incidente Crítico: Incertidumbre en la Demanda (10,000 Iteraciones)</div>
+        <h2 class="slide-title">Simulación Monte Carlo: Escenarios Probabilísticos y Gestión de Riesgo</h2>
+      </div>
+      <div class="speaker-pill pill-m3">Bloque 3 · Kevin Axel Acosta (10:00–11:30)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-2">
+        <div class="card card-lime">
+          <h3>🎲 Distribuciones de Afluencia e Intervalos de Confianza (95%)</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig13_monte_carlo_distribucion_afluencia.png" alt="Simulación Monte Carlo Distribución de Afluencia" />
+          </div>
+          <p class="chart-caption">Variables estocásticas: Clima ~ Beta(6,2), Gasto ~ Log-Normal, Viralidad ~ Triangular(0.75, 1.05, 1.65) y Canje ~ Normal Truncada(0.22, 0.05).</p>
+        </div>
+
+        <div class="card card-magenta">
+          <h3>🛡️ Riesgo de Saturación en Comercios &amp; Protocolo de Control</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig14_monte_carlo_riesgo_saturacion_comercios.png" alt="Riesgo de Saturación en los 15 Comercios" />
+          </div>
+          <table class="data-table" style="margin-top:4px;">
+            <thead>
+              <tr><th>Escenario</th><th>Prob.</th><th>Visitantes</th><th>Derrama Est.</th><th>Acción Estratégica</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1. Pesimista (Lluvia)</td><td>15%</td><td>4,784</td><td>$1.51M</td><td>Bonos dobles en andenes</td></tr>
+              <tr class="highlight-row"><td>2. Moderado (Base)</td><td>50%</td><td>5,922</td><td>$1.95M</td><td>Plan óptimo IO vigente</td></tr>
+              <tr><td>3. Optimista</td><td>25%</td><td>7,291</td><td>$2.53M</td><td>Desvío a Lerma/Zinacantepec</td></tr>
+              <tr><td>4. Estrés / Viral</td><td>5%</td><td>9,012</td><td>$3.46M</td><td><strong>Enfriamiento Dinámico (85%)</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>MODELOS ESTOCÁSTICOS · MONTE CARLO</span> <span>09 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 10: INVESTIGACIÓN DE OPERACIONES — ASIGNACIÓN ÓPTIMA           -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Axel — 11:30 a 13:15]</strong> Con el riesgo acotado, en Investigación de Operaciones formulamos un modelo de Programación Lineal de 93 variables resuelto a optimalidad global con HiGHS. Su función objetivo maximiza la derrama neta ponderada por Rareza Inversa, bono de temporada valle y ahorro de CO₂, sujeta a presupuesto ($250k), equidad territorial (20%–32% por municipio) y capacidad física de cada uno de los 15 comercios. El resultado destina 44% del presupuesto a la Temporada Valle y 80% a pueblos emergentes.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">UCA Investigación de Operaciones · Programación Lineal (93 Variables · Solver HiGHS)</div>
+        <h2 class="slide-title">Optimización del Presupuesto Publicitario ($250,000 MXN) y Capacidad de Carga</h2>
+      </div>
+      <div class="speaker-pill pill-m3">Bloque 3 · Kevin Axel Acosta (11:30–13:15)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-2">
+        <div class="card card-cyan">
+          <h3>💰 Reparto Óptimo por Destino, Canal y Temporada Contracíclica</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig7_io_asignacion_optima_presupuesto.png" alt="Asignación Óptima del Presupuesto Publicitario" />
+          </div>
+          <p class="chart-caption"><strong>Decisión Óptima:</strong> <strong>44.0%</strong> ($110k) a Temporada Valle (Sep-Oct); <strong>80%</strong> a Metepec, Zinacantepec y Lerma; <strong>38%</strong> a Tótems QR en Andenes + <strong>35%</strong> TikTok/Reels.</p>
+        </div>
+
+        <div class="card card-lime">
+          <h3>🏪 Cero Sobresaturación en los 15 Comercios Afiliados</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig8_io_flujos_y_capacidad_comercios.png" alt="Flujos Óptimos y Capacidad en los 15 Comercios" />
+          </div>
+          <p class="chart-caption"><strong>Garantía Matemática:</strong> Todos los talleres artesanales, cooperativas ecoturísticas y fondas operan ≤100% de su capacidad física y reciben su piso mínimo de clientes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>INVESTIGACIÓN DE OPERACIONES · LP HiGHS</span> <span>10 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 11: PRECIOS SOMBRA, SENSIBILIDAD Y COMPARATIVA DE ESCENARIOS   -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Axel — 13:15 a 14:15]</strong> El análisis de dualidad y sensibilidad arrojó un hallazgo crucial para la toma de decisiones: hoy el precio sombra del presupuesto es de $13.71 unidades por peso invertido, pero a partir de $300,000 MXN cae exactamente a cero porque los 15 comercios alcanzan su techo físico (19,052 visitas). Invertir más sin ampliar la red de talleres sería ineficiente. Además, comparado con una pauta tradicional concentrada en Toluca, nuestra solución eleva la derrama en Zinacantepec +235.8% y en Lerma +250.9%.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Dualidad, Análisis de Sensibilidad y Comparación de Escenarios (Tradicional vs. IO)</div>
+        <h2 class="slide-title">Precios Sombra: ¿Cuándo Dejar de Invertir para No Saturar Comunidades?</h2>
+      </div>
+      <div class="speaker-pill pill-m3">Bloque 3 · Kevin Axel Acosta (13:15–14:15)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="grid-2-rev">
+        <div class="card card-purple">
+          <h3>🔍 Variables Duales (Precios Sombra) Clave</h3>
+          <table class="data-table">
+            <thead>
+              <tr><th>Restricción Activa</th><th>Precio Sombra <span style="text-transform:none;">(λ)</span></th><th>Implicación Estratégica</th></tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row"><td>Presupuesto ($250k)</td><td>+13.71</td><td>Alto retorno hasta $290k MXN</td></tr>
+              <tr><td>Presupuesto (≥$300k)</td><td><strong>0.00</strong></td><td>Techo físico alcanzado: afiliar +20% comercios antes de escalar</td></tr>
+              <tr><td>Cap. Lerma (Media)</td><td>+67.19</td><td>Cuello de botella: sumar talleres de tule en S. Pedro Tultepec</td></tr>
+              <tr><td>Tope Tótems QR (38%)</td><td>+4.41</td><td>Canal más rentable (CAC $14 MXN)</td></tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin-top:8px;">📊 Redistribución Territorial Lograda</h3>
+          <ul>
+            <li><strong>Zinacantepec:</strong> $262k → <strong class="text-lime">$878k MXN (+235.8%)</strong></li>
+            <li><strong>Lerma:</strong> $351k → <strong class="text-lime">$1,231k MXN (+250.9%)</strong></li>
+            <li><strong>Metepec:</strong> $600k → <strong class="text-lime">$1,161k MXN (+93.5%)</strong></li>
+            <li><strong>Toluca Centro:</strong> Descongestionado al 69.1% de capacidad manteniendo $972k MXN.</li>
+          </ul>
+        </div>
+
+        <div class="card card-cyan">
+          <h3>📉 Curvas de Sensibilidad y Ganancia Redistributiva</h3>
+          <div class="chart-frame">
+            <img src="kpis/fig9_io_sensibilidad_y_comparativa.png" alt="Sensibilidad Presupuestaria y Comparativa de Escenarios" />
+          </div>
+          <p class="chart-caption">Al expandir +20% la red de comercios afiliados (curva verde), el techo de derrama sostenible sube de $4.75M a <strong>$5.70M MXN</strong> sin riesgo de <em>overtourism</em>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>SENSIBILIDAD &amp; COMPARATIVA DE ESCENARIOS</span> <span>11 / 12</span></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SLIDE 12: IMPACTO INTEGRAL, CONCLUSIONES Y CIERRE                    -->
+  <!-- =================================================================== -->
+  <section class="slide" data-notes="<strong>[Axel — 14:15 a 15:00]</strong> En conclusión, respondiendo con evidencia cuantitativa a la pregunta central: Mexamonsters transforma $250,000 pesos de campaña en $4.24 millones de pesos de derrama neta comunitaria (ROAS social de 16.97x), beneficia directamente a 16,109 viajeros con $713,912 pesos en descuentos y evita 117 toneladas de CO₂ al impulsar el Tren Eléctrico El Insurgente. Demostramos que la Ciencia de Datos puede construir un turismo más justo, rentable y sostenible para México. Muchas gracias, quedamos atentos a sus preguntas.">
+    <div class="slide-header">
+      <div>
+        <div class="slide-kicker">Propuesta Final, Indicadores de Desempeño e Impacto (Económico, Social y Ambiental)</div>
+        <h2 class="slide-title">Resultados Consolidados y Conclusiones: Ciencia de Datos para un Turismo Justo</h2>
+      </div>
+      <div class="speaker-pill pill-m3">Bloque 3 · Kevin Axel Acosta (14:15–15:00)</div>
+    </div>
+
+    <div class="slide-body">
+      <div class="kpi-row">
+        <div class="kpi-box" style="border-color: rgba(184,255,0,0.5);">
+          <div class="kpi-val text-lime">$4.24M</div>
+          <div class="kpi-lbl">Derrama Neta Comunitaria</div>
+          <div class="kpi-sub">+95.7% vs. campaña tradicional</div>
+        </div>
+        <div class="kpi-box" style="border-color: rgba(0,240,255,0.5);">
+          <div class="kpi-val text-cyan">16.97x</div>
+          <div class="kpi-lbl">ROAS Social Neto</div>
+          <div class="kpi-sub">CAC efectivo: $15.52 MXN</div>
+        </div>
+        <div class="kpi-box" style="border-color: rgba(255,0,122,0.5);">
+          <div class="kpi-val text-magenta">16,109</div>
+          <div class="kpi-lbl">Viajeros Redistribuidos</div>
+          <div class="kpi-sub">$713.9k MXN ahorro a familias</div>
+        </div>
+        <div class="kpi-box" style="border-color: rgba(168,85,247,0.55);">
+          <div class="kpi-val text-purple">117.06 t</div>
+          <div class="kpi-lbl">CO₂ Evitado (Trimestre)</div>
+          <div class="kpi-sub">6.2–8.4 kg CO₂ / viaje en tren</div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-lime">
+          <h3>✅ Viabilidad y Equilibrio</h3>
+          <ul>
+            <li><strong>Económico:</strong> Duplica la derrama retenida por MIPYMES locales ($4.24M vs. $2.17M) sin comisiones intermediarias.</li>
+            <li><strong>Social:</strong> Incluye a adultos mayores y familias sin redes mediante tótems QR en estaciones y cupones OTP.</li>
+            <li><strong>Ambiental:</strong> Protege el Nevado de Toluca y las Ciénegas de Lerma con restricciones duras de capacidad de carga.</li>
+          </ul>
+        </div>
+
+        <div class="card card-cyan">
+          <h3>⚠️ Limitaciones y Mitigación</h3>
+          <ul>
+            <li><strong>Telemetría simulada en Fase Piloto:</strong> Parametrizada con fuentes oficiales reales (CETM 2024, SICT, DENUE) y lista para calibrarse con tráfico real del piloto.</li>
+            <li><strong>Capacidad instalada actual (15 comercios):</strong> El modelo indica exactamente cuándo ampliar la red (+20% talleres) al superar $300k de pauta.</li>
+          </ul>
+        </div>
+
+        <div class="card card-magenta">
+          <h3>🚀 Siguiente Paso (Fase 2)</h3>
+          <ul>
+            <li>Despliegue piloto en el corredor <strong>El Insurgente</strong> durante la Temporada Valle (Septiembre–Octubre).</li>
+            <li>Réplica escalable hacia otros sistemas de movilidad limpia: <strong>Cablebús CDMX, Mexicable y Tren Maya</strong>.</li>
+            <li>Repositorio abierto y reproducible en GitHub con 14 figuras, 2 DBs SQLite y 2 modelos <code>.pkl</code>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uca-arrow-banner" style="font-size:13.5px;">
+        ¡MUCHAS GRACIAS! · Equipo Grupo 501 (Jessica Carrasco · Diana Victoria Hernández · Kevin Axel Acosta) · Sesión de Preguntas del Sínodo
+      </div>
+    </div>
+
+    <div class="greca-corner"><span>CONCLUSIONES &amp; DEFENSA FINAL</span> <span>12 / 12</span></div>
+  </section>
+
+</div>
+
+<!-- Presenter Notes Drawer -->
+<div id="notes-panel">
+  <h4>📝 Guion de Oratoria (Notas del Presentador — Pulsa N para ocultar)</h4>
+  <div id="notes-content"></div>
+</div>
+
+<!-- Controls Bar -->
+<div id="controls-bar">
+  <div class="ctrl-group">
+    <button class="btn-ctrl" onclick="prevSlide()" title="Anterior (←)">◀ Anterior</button>
+    <span id="slide-counter">01 / 12</span>
+    <button class="btn-ctrl btn-primary" onclick="nextSlide()" title="Siguiente (→)">Siguiente ▶</button>
+    <div id="progress-track"><div id="progress-fill"></div></div>
+  </div>
+
+  <div class="ctrl-group">
+    <span id="timer-display" title="Cronómetro del Coloquio (15:00)">15:00</span>
+    <button class="btn-ctrl" id="timer-btn" onclick="toggleTimer()">▶ Iniciar 15m</button>
+    <button class="btn-ctrl" onclick="resetTimer()">↺</button>
+  </div>
+
+  <div class="ctrl-group">
+    <button class="btn-ctrl" onclick="toggleNotes()" title="Ver/Ocultar guion (N)">📝 Guion (N)</button>
+    <button class="btn-ctrl" onclick="toggleFullscreen()" title="Pantalla completa (F)">⛶ Pantalla Completa</button>
+    <button class="btn-ctrl btn-magenta" onclick="window.print()" title="Guardar como PDF horizontal">🖨️ Exportar PDF</button>
+  </div>
+</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const counterEl = document.getElementById('slide-counter');
+  const progressFill = document.getElementById('progress-fill');
+  const notesPanel = document.getElementById('notes-panel');
+  const notesContent = document.getElementById('notes-content');
+  let currentIdx = 0;
+
+  function showSlide(idx) {
+    if (idx < 0) idx = 0;
+    if (idx >= slides.length) idx = slides.length - 1;
+    slides[currentIdx].classList.remove('active');
+    currentIdx = idx;
+    slides[currentIdx].classList.add('active');
+    const num = String(currentIdx + 1).padStart(2, '0');
+    const tot = String(slides.length).padStart(2, '0');
+    counterEl.textContent = `${num} / ${tot}`;
+    progressFill.style.width = `${((currentIdx + 1) / slides.length) * 100}%`;
+    notesContent.innerHTML = slides[currentIdx].getAttribute('data-notes') || '';
+  }
+
+  function nextSlide() { showSlide(currentIdx + 1); }
+  function prevSlide() { showSlide(currentIdx - 1); }
+  function toggleNotes() { notesPanel.classList.toggle('open'); }
+
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(() => {});
+    } else {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+      e.preventDefault();
+      nextSlide();
+    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
+      prevSlide();
+    } else if (e.key.toLowerCase() === 'n') {
+      toggleNotes();
+    } else if (e.key.toLowerCase() === 'f') {
+      toggleFullscreen();
+    } else if (e.key === 'Home') {
+      showSlide(0);
+    } else if (e.key === 'End') {
+      showSlide(slides.length - 1);
+    }
+  });
+
+  // 15-minute Coloquio Countdown Timer
+  let totalSeconds = 15 * 60;
+  let timerInterval = null;
+  const timerDisplay = document.getElementById('timer-display');
+  const timerBtn = document.getElementById('timer-btn');
+
+  function renderTimer() {
+    const m = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+    const s = String(totalSeconds % 60).padStart(2, '0');
+    timerDisplay.textContent = `${m}:${s}`;
+    if (totalSeconds <= 120) {
+      timerDisplay.style.color = '#FF4DA6';
+      timerDisplay.style.borderColor = '#FF007A';
+    } else {
+      timerDisplay.style.color = '#B8FF00';
+      timerDisplay.style.borderColor = 'rgba(184, 255, 0, 0.35)';
+    }
+  }
+
+  function toggleTimer() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerBtn.textContent = '▶ Reanudar';
+    } else {
+      timerBtn.textContent = '⏸ Pausar';
+      timerInterval = setInterval(() => {
+        if (totalSeconds > 0) {
+          totalSeconds--;
+          renderTimer();
+        } else {
+          clearInterval(timerInterval);
+          timerInterval = null;
+          timerBtn.textContent = '⏱ Tiempo';
+        }
+      }, 1000);
+    }
+  }
+
+  function resetTimer() {
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    totalSeconds = 15 * 60;
+    timerBtn.textContent = '▶ Iniciar 15m';
+    renderTimer();
+  }
+
+  // Initialize first slide notes
+  showSlide(0);
+</script>
+</body>
+</html>
